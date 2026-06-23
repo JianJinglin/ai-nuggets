@@ -1018,3 +1018,497 @@ Substantive shortlist (after filtering general/calendar/sentiment links):
 
 Source-side issues: Endpoints article bodies 403'd from this IP on retry; substituted with SEC filings, Bloomberg/Reuters mirrors, and BioPharma Dive/Fierce Biotech for the same items. No content gap.
 === 2026-06-09T03:28:22-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-10T03:10:11-07:00 start calibr-briefing ===
+Commit landed. Final summary of today's run:
+
+Calibr-Skaggs Daily Briefing for Wednesday, June 10, 2026 — shipped both episodes. The lead story is Parabilis Medicines pricing the largest biotech IPO in history overnight ($670M primary + $75M concurrent placement = $745M total at $20/share, above the $17-19 marketed range, trading on Nasdaq as PBLS today). Strong Calibr fit: chemistry-platform company, intracellular undruggable target (β-catenin:TCF), Helicon stabilized-peptide modality, Verdine pedigree, recent Regeneron $2.3B antibody-Helicon-conjugate deal.
+
+Files shipped:
+- `podcasts/calibr-briefing/scripts/2026-06-10-pharma-headlines.txt` (8,664 chars, 469.5s / ~7:50 mp3)
+- `podcasts/calibr-briefing/scripts/2026-06-10-parabilis-ipo-spotlight.txt` (11,307 chars, 597.2s / ~9:57 mp3)
+- Both mp3s uploaded to R2 (`ai-nuggets-episodes` bucket)
+- `podcasts/calibr-briefing/feed.xml` updated with two new items at the top
+- Single commit `b510a40`; orchestrator will push at end of run
+
+Candidate funnel (sources scanned: Endpoints, Fierce Biotech, Fierce Pharma, BioPharma Dive, STAT, BioSpace, additional web searches):
+- Parabilis Medicines IPO ($670M record) — Endpoints, Fierce Biotech, Bloomberg, BioPharma Dive  **← CHOSEN for spotlight + headline #1**
+- Gilead-Merck ISLEND-1/2 once-weekly oral HIV Phase 3 win — Endpoints, BioPharma Dive, Fierce Pharma  **← headline #2**
+- Gilead-Merck KEYNOTE-D46/EVOKE-03 Trodelvy NSCLC Phase 3 discontinuation — Endpoints, BioPharma Dive  **← headline #3**
+- Treeline Biosciences / Standard BioTools reverse merger (announced June 8) — Endpoints, BioPharma Dive, Fierce Biotech  **← headline #4**
+- Novo Nordisk CagriSema REIMAGINE 1/2/3 Phase 3 T2D data at ADA 2026 — Novo PR, ClinicalTrialsArena  **← headline #5**
+- WuXi AppTec added to Pentagon entities list — Fierce Pharma  **← headline #6a**
+- Sanofi-Owkin multi-year AI agent expansion — Fierce Pharma  **← headline #6b**
+- Sanofi Phase 3 autoimmune trial early-termination (Fierce Biotech tease) — could not confirm specifics, dropped
+- City Therapeutics $99.5M extra-hepatic RNAi Series B — already covered in yesterday's headlines, omitted
+- ADC Therapeutics LOTIS-5 safety signal (June 3-4) — already older news
+- ASCO 2026 daraxonrasib / pumitamig recap — already covered in prior episodes
+- AbbVie Skyrizi ad spending, AstraZeneca LinkedIn reprimand, Hikma Ohio investment — too marginal for Calibr audience
+
+Sources:
+- [Parabilis $670M IPO sets new biotech record](https://endpoints.news/parabilis-670m-ipo-sets-new-biotech-record-will-fund-cancer-drug/)
+- [Drugmaker Parabilis Raises $745 Million in US IPO, Placement (Bloomberg)](https://www.bloomberg.com/news/articles/2026-06-10/drugmaker-parabilis-raises-745-million-in-us-ipo-placement)
+- [After raising $800M, Parabilis seeks an IPO to pursue 'undruggable' targets (BioPharma Dive)](https://www.biopharmadive.com/news/parabilis-biotech-ipo-helicon-peptide-desmoid/820709/)
+- [Parabilis–Regeneron $2.3B antibody-Helicon-conjugate collaboration](https://parabilismed.com/press-release/parabilis-medicines-announces-strategic-collaboration-with-regeneron-pharmaceuticals-to-advance-novel-antibody-helicon-conjugates-across-multiple-therapeutic-areas/)
+- [Zolucatetide FDA Orphan Drug designation in desmoid tumors](https://parabilismed.com/press-release/parabilis-medicines-zolucatetide-the-first-and-only-direct-inhibitor-of-the-elusive-%CE%B2-catenintcf-interaction-receives-fda-orphan-drug-designation-for-the-treatment-of-desmoid-tumors/)
+- [Gilead and Merck mixed outcomes in lung cancer, HIV studies (BioPharma Dive)](https://www.biopharmadive.com/news/merck-gilead-trodelvy-evoke-islend-hiv-results/822344/)
+- [Treeline to go public via reverse merger with Standard BioTools (Endpoints)](https://endpoints.news/treeline-to-go-public-via-reverse-merger-with-standard-biotools/)
+- [Novo Nordisk CagriSema REIMAGINE Phase 3 T2D at ADA 2026](https://www.prnewswire.com/news-releases/novo-nordisks-cagrisema-2-4-mg--2-4-mg-demonstrated-significant-reduction-in-hba1c-and-weight-across-multiple-studies-in-the-reimagine-program-presented-at-ada-2026--302793443.html)
+=== 2026-06-10T03:23:43-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-11T03:10:16-07:00 start calibr-briefing ===
+Both episodes published, feed updated, committed (bdb26be). Orchestrator will push.
+
+**Candidate funnel (Thursday 2026-06-11):**
+
+Sources scanned: Fierce Biotech, Fierce Pharma, BioPharma Dive, Endpoints News (403, used homepage via BioPharma Dive index instead), BioSpace, press releases via web search.
+
+Substantive shortlist (post-filter):
+- Novartis-Orionis Allo-Glue collaboration expansion — $40M upfront + up to $1.4B milestones (https://www.fiercebiotech.com/biotech/novartis-sticks-2nd-deal-molecular-glue-biotech-orionis-worth-14b) **[CHOSEN: headlines #1 + SPOTLIGHT]**
+- Sanofi halts MOBILIZE Phase 3 riliprubart in refractory CIDP — IDMC futility call (https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444) **[CHOSEN: headlines #2]**
+- Lilly-AlzeCure ACD680 gamma-secretase modulator out-licensing — $10M upfront + $1B+ milestones (https://www.fiercebiotech.com/biotech/lilly-licenses-alzecure-alzheimers-asset-1b-biobucks) **[CHOSEN: headlines #3]**
+- ADA 2026 CagriSema vs retatrutide — Novo CSO Lange "jury still out" (https://www.fiercebiotech.com/biotech/ada-more-cagrisema-weight-loss-data-coming-jury-still-out-amid-tough-retatrutide) **[CHOSEN: headlines #4]**
+- SonoThera $125M Series B — ultrasound-mediated genetic delivery (https://www.fiercebiotech.com/biotech/big-pharma-backed-sonothera-sounds-125m-series-b-bubble-based-genetic-delivery) **[CHOSEN: headlines #5a]**
+- Ethyreal Bio $101M launch — anti-TSHR for Graves'/TED (https://www.biopharmadive.com/news/ethyreal-bio-graves-thyroid-eye-disease-tshr/822477/) **[CHOSEN: headlines #5b]**
+- Disc Medicine FDA alignment on bitopertin path (EPP) **[CHOSEN: headlines #6a]**
+- May layoff tracker — ~7000 cuts, Takeda + BioNTech majority **[CHOSEN: headlines #6b]**
+- TG Therapeutics Briumvi Phase 3 ENHANCE single-infusion bioequivalence — covered late-May, stale for today's window
+- Disc Medicine FDA meeting — included as closer
+
+Spotlight rationale: Novartis-Orionis chosen over Sanofi halt because it (a) is a positive chemistry-platform deal with strong Calibr read-through to small-molecule + chemoproteomics capability, (b) compounds on the Nurix-Roche TPD spotlight thread from Monday and the Parabilis platform thread from Wednesday into a coherent three-week modality-investment narrative, and (c) the AI-driven discovery angle is a direct PROMPT.md focus area.
+=== 2026-06-11T03:25:48-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-12T03:10:05-07:00 start calibr-briefing ===
+Both episodes published, audio uploaded to R2, feed updated, committed (3cc263e). Orchestrator will push.
+
+**Candidate funnel (Friday 2026-06-12):**
+
+Sources scanned: Fierce Biotech, Fierce Pharma, BioPharma Dive, Endpoints News (403 — used STAT News + GEN as fallback), STAT News biotech, Genetic Engineering News, Clinical Trials Arena, BioSpace, Takeda press release, ChEMBL/Schrödinger background searches.
+
+Substantive shortlist (post-filter):
+- Takeda zasocitinib LATITUDE Atlas Phase 3 head-to-head vs Sotyktu — >35% PASI 100 at week 16 vs ~14% deucravacitinib (https://www.biopharmadive.com/news/takeda-zasocitinib-sotyktu-psoriasis-trial/822500/) **[CHOSEN: headlines #1 + SPOTLIGHT]**
+- Novartis del-brax FORTITUDE Phase 1/2 biomarker hit in FSHD — first asset-level readout from $12B Avidity acquisition (https://www.biopharmadive.com/news/novartis-del-brax-avidity-trial-data/822628/) **[CHOSEN: headlines #2]**
+- J&J Imaavy (nipocalimab) ENERGY Phase 2/3 wAIHA — durable hemoglobin response, FDA Priority Review (https://www.jnj.com/media-center/press-releases/imaavy-nipocalimab-aahu-demonstrates-durable-hemoglobin-response-and-rapid-onset-of-effect-in-pivotal-phase-2-3-study-in-warm-autoimmune-hemolytic-anemia-waiha-an-autoantibody-driven-disease-with-no-fda-approved-therapies) **[CHOSEN: headlines #3]**
+- Genentech R&D layoffs — Vishva Dixit + cell-therapy/ID/physiological-chemistry unit closures (https://www.biospace.com/job-trends/genentech-r-d-layoffs-hit-top-exec-whos-been-with-the-biotech-nearly-30-years) **[CHOSEN: headlines #4]**
+- Kardigan cardiology biotech IPO terms — $350M raise, 13th biotech IPO of 2026 (https://www.fiercebiotech.com/biotech/cardiovascular-focused-kardigan-plans-bring-cozy-320m-haul-upcoming-ipo) **[CHOSEN: headlines #5]**
+- Summit pulls $500M share sale a day after announcing — ivonescimab dynamics (https://www.biopharmadive.com/news/summit-therapeutics-pulls-500-million-share-sale-pd1-vegf-ivonescimab/822619/) **[CHOSEN: headlines #6]**
+- Incyte–Vega $2B acquisition — covered as headlines #3 on 6-09, stale, skipped
+- Alnylam–Inceptive $2B AI-RNA deal — dated 6-04, stale, skipped
+- GSK–Nuvalent $10.6B — was 6-09 spotlight, stale, skipped
+- Sanofi MOBILIZE halt + Lilly-AlzeCure ACD680 + ADA 2026 CagriSema — all 6-11 headlines, skipped
+- Astellas Xtandi patent strategy + Novo Nordisk data breach + EU pricing — too narrow/internal, deprioritized
+- 10x Genomics–Proteintech Genomics — tooling/non-therapeutic, deprioritized
+
+Items opened in full: Takeda LATITUDE Atlas press release + LATITUDE PsO 3001/3002 press release (Schrödinger Nimbus FEP+ background); BioPharma Dive del-brax, Sotyktu head-to-head, Summit articles; BioSpace AI-design coverage; Genentech layoff article; Kardigan IPO Renaissance Capital terms.
+
+Spotlight rationale: Takeda zasocitinib chosen over Novartis del-brax because (a) it hits the AI-in-drug-discovery focus area directly — Schrödinger's FEP+ free-energy-perturbation campaign at the JH2 pseudokinase regulatory domain is a textbook physics-based computational chemistry validation event, (b) it reshapes the competitive landscape at the first-in-class oral TYK2 slot where Sotyktu had failed commercially, and (c) it completes the four-modality validation arc of the week (Nurix-Roche heterobifunctional degraders Monday → Parabilis stapled peptides Wednesday → Orionis monovalent glues Thursday → Nimbus-Schrödinger selective allosteric kinase Friday) into a single thematic frame for Calibr's chemistry-platform investments.
+
+=== 2026-06-12T... done calibr-briefing ===
+=== 2026-06-12T03:27:44-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-13T03:10:05-07:00 start calibr-briefing ===
+Both episodes published. Now printing the candidate funnel.
+
+Both episodes published, audio uploaded to R2, feed updated, committed (2816d07). Orchestrator will push.
+
+**Candidate funnel (Saturday 2026-06-13):**
+
+Sources scanned: Fierce Biotech, Fierce Pharma, Endpoints News (403 on listing pages — used the search-engine cache instead), BioPharma Dive, STAT News biotech, Genetic Engineering News, BioSpace, J&J/Sarepta/SonoThera press releases, EHA 2026 conference coverage, FDA calendar, plus targeted searches for in-vivo CAR-T / MASH-FGF21 / Foresite portfolio activity.
+
+Substantive shortlist (post-filter):
+- SonoThera $125M Series B (closed June 10) — Vida-led, broad pharma CVC syndicate, non-viral ultrasound microbubble gene-therapy platform, full 13kb dystrophin delivery, DMD IND 2027, ADPKD #2 — https://www.biospace.com/press-releases/sonothera-closes-oversubscribed-125-million-series-b-financing-to-advance-clinical-development-of-ultrasound-mediated-nonviral-genetic-medicines **[CHOSEN: headlines #1 + SPOTLIGHT]**
+- J&J MonumenTAL-3 EHA plenary — Talvey (GPRC5D x CD3 bispecific) + Darzalex Faspro ± pom in R/R MM after ≥1 prior line; PFS hazard up to 72% reduction; first Phase 3 evidence of GPRC5D bispecific in earlier-line MM — https://www.fiercepharma.com/pharma/eha-jj-sharpens-myeloma-edge-talvey-darzalex-faspro-combo-proves-its-worth-earlier-disease **[CHOSEN: headlines #2]**
+- Rapport Therapeutics RAP-219 Phase 3 enrollment open in focal epilepsy — selective NAM of TARP-γ8 AMPA-receptor subunit, Ph2 78% median seizure reduction, Ph3 powered 40-50% — https://www.biopharmadive.com/news/Rapport-Ceesay-seizure-epilepsy-drug-neuroscience-biotech-product-launch/822809/ **[CHOSEN: headlines #3]**
+- Novo Wegovy oral MHRA UK approval — extends oral GLP-1 franchise into Europe's largest privately-funded weight-loss market after US pricing parity vs Lilly Foundayo — https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026 **[CHOSEN: headlines #4]**
+- Jazz/PharmaMar Zepzelca IMforte Phase 3 confirmatory in 1L maintenance ES-SCLC failed; accelerated approval (2L SCLC 2020) now at risk — https://www.fiercepharma.com/pharma/latest-twist-zepzelca-saga-jazz-and-pharmamar-lung-cancer-drug-fails-phase-3-test **[CHOSEN: headlines #5]**
+- Bezos's Prometheus $12B raise at $41B valuation — physics-grounded foundation-model family for "artificial general engineer" with explicit drug-compound scope — https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/ **[CHOSEN: headlines #6]**
+- Takeda zasocitinib LATITUDE Atlas — was 6-12 spotlight, stale, skipped
+- Novartis del-brax FORTITUDE — was 6-12 headlines #2, stale, skipped
+- J&J Imaavy nipocalimab ENERGY in wAIHA — was 6-12 headlines #3, stale, skipped
+- Genentech R&D layoffs — was 6-12 headlines #4, stale, skipped
+- Kardigan cardiology IPO terms — was 6-12 headlines #5, stale, skipped
+- Summit Therapeutics pulled $500M share sale — was 6-12 headlines #6, stale, skipped
+- Perrigo CEO ousted / Apnimed Kevin Lind CEO — leadership noise, deprioritized
+- Ipsen R&D podcast — no concrete data, deprioritized
+- China Order 818 "tech track" alt-approval pathway — older policy news (June 10), deprioritized
+- BioCryst APeX-P / ALPHA-STAR at EAACI — narrow HAE, deprioritized
+- PharmaEssentia/Forus Therapeutics ($36.5M) + AmMax/Lonza ADC + Adial/Azora + Rocket PRV sale ($180M) — small bolt-ons, deprioritized
+
+Items opened in full: SonoThera BioSpace press release + Fierce Biotech analysis + GEN coverage (microbubble + RIPPLE/PORE technical details, full investor syndicate, IND timeline); MonumenTAL-3 search-cached Fierce Pharma article (PFS/OS hazards, cytopenia rates); Rapport RAP-219 BioPharma Dive; SonoThera Series A page (December 2022 baseline); Prometheus TechCrunch + CNBC; oral GLP-1 tracker and Zepzelca fail articles via search-cache only (Fierce Pharma 403'd on direct fetch).
+
+Spotlight rationale: SonoThera chosen over MonumenTAL-3 because (a) it maps directly onto Calibr's in-vivo CAR-T + cell-targeted-delivery focus area, while MonumenTAL-3 is hematology/oncology with weak Calibr read-through, (b) the non-viral platform thesis arrives exactly as AAV hits its safety ceiling (Elevidys boxed warning + acute liver failure deaths), giving a clear architectural-shift narrative, (c) the broad pharma CVC syndicate (J&J/Bayer/UCB/Otsuka/Vertex) extends the platform-validation arc covered all week (Nurix Mon → Parabilis Wed → Orionis Thu → Nimbus-Schrödinger Fri → SonoThera Sat), (d) SonoThera received only a brief 2-sentence mention in Thursday's headlines roundup (item #5, lumped with Ethyreal Bio) and never got the deep treatment, so the spotlight depth is not redundant.
+
+=== 2026-06-13T... done calibr-briefing ===
+=== 2026-06-13T03:28:25-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-14T03:10:05-07:00 start calibr-briefing ===
+Both episodes shipped. Commit `fa895c0` covers headlines + spotlight (orchestrator will push).
+
+**2026-06-14 Calibr-Skaggs Daily Briefing — final summary**
+
+- Commit: `fa895c0` Calibr 2026-06-14
+- Headlines: `2026-06-14-pharma-headlines.mp3` (7:13, 3.5MB)
+- Spotlight: `2026-06-14-legend-in-vivo-car-t-spotlight.mp3` (9:18, 4.5MB)
+- R2 uploads to `ai-nuggets-episodes` bucket: both succeeded
+- Feed XML: validated, 2 new items inserted
+
+**Candidate funnel**
+
+Sources scanned (all 8 from PROMPT.md plus EHA press wire):
+- Fierce Biotech / Fierce Pharma — homepage scan
+- Endpoints News — homepage blocked HTTP 403 from this IP; covered via cross-references
+- BioPharma Dive — homepage scan
+- STAT News — homepage scan
+- PR Newswire / BusinessWire / GlobeNewswire — EHA company press releases
+- Genetic Engineering & Biotech News — no fresh material today
+- The Biotech Voyager / Clinical Trials Arena — no fresh material today
+
+Shortlist (Stockholm EHA 2026 dominated the day, June 11–14):
+- **Legend Biotech LB2501 CD19/CD20 in-vivo CAR-T** — late-breaking oral EHA Sunday, 100% ORR / 83% CR at DL2, zero lymphodepletion — **CHOSEN SPOTLIGHT**
+- **Lilly-Ajax AJ1-11095 first-in-class Type-II JAK2 inhibitor Phase 1** — EHA Saturday, 70% SVR35 in 2L MF — **CHOSEN headlines #2**
+- **Lilly Jaypirca BRUIN CLL-322** — EHA late-breaker, 45% PFS hazard reduction — **CHOSEN headlines #3**
+- **Sanofi Tzield FDA pediatric T1D approval** — June 13 — **CHOSEN headlines #4**
+- **Novartis-Avidity del-brax FSHD biomarker primary endpoint hit** — June 11 — **CHOSEN headlines #5**
+- **Genentech gRED layoffs (Dixit/Tan/McDevitt)** — June 11 — **CHOSEN headlines #6**
+- Kardigan $373M IPO pricing — covered yesterday's news cycle, deprioritized
+- J&J MonumenTAL-3 EHA plenary — covered in yesterday's headlines
+- Kelonia ASCO update — already two weeks old, used as comparator in spotlight
+
+Selection rationale: Legend's LB2501 readout is today's news (EHA Stockholm Sunday late-breaker), lands squarely in Calibr's #1 focus area (in-vivo CAR-T), and is the cleanest first-in-human in-vivo CAR-T efficacy/safety package in oncology — a structural inflection point for the modality.
+
+Source-side notes: Endpoints homepage returned 403 from cron IP (covered via cross-references); no other failures.
+=== 2026-06-14T03:28:31-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-15T03:10:06-07:00 start calibr-briefing ===
+Both episodes shipped. Calibr 2026-06-15 commit `fcc6b61`.
+
+## Candidate funnel — 2026-06-15
+
+**Sources scanned:**
+- Endpoints News (homepage 403 Forbidden, news index 403 Forbidden; relied on Google `site:endpoints.news` for recent items)
+- Fierce Biotech / Fierce Pharma (most recent items dated June 11-13)
+- STAT News biotech (most recent dated through ~June 12)
+- BioPharma Dive (most recent ~June 11)
+- BioSpace (today's homepage + press release lists; only non-EHA item dated June 15 visible)
+- Targeted/topical searches: EHA late-breakers, EHA Sunday session, AML/MF/MM Phase 3 readouts, in-vivo CAR-T, AAV-alternatives, Foresite portfolio
+
+**Substantive shortlist** (post-disambiguation, EHA Sunday late-breakers + a few non-EHA items, filtering items already covered in 06-13/06-14 Calibr episodes):
+- Karyopharm/Menarini SENTRY Phase 3 frontline MF — selinexor + ruxolitinib n=353 — https://www.globenewswire.com/news-release/2026/06/14/3311439/21662/en/Menarini-Group-Reports-Data-from-the-Phase-3-SENTRY-Trial-of-Selinexor-NEXPOVIO-Plus-Ruxolitinib-in-Myelofibrosis-at-The-European-Hematology-Association-EHA-2026-Congress.html — **CHOSEN (spotlight + headlines #1)**
+- Kura/Kyowa Kirin KOMET-007 frontline AML ziftomenib + 7+3 — https://www.globenewswire.com/news-release/2026/05/12/3293020/35186/en/Kura-Oncology-and-Kyowa-Kirin-to-Present-Updated-Frontline-Ziftomenib-7-3-Combination-Data-at-EHA-2026-Congress.html — **CHOSEN (headlines #2)**
+- HOVON-156/PrE0905 gilteritinib vs midostaurin frontline FLT3-mut AML (Astellas vs Novartis, OS HR 1.02 missed) — AJMC summary — **CHOSEN (headlines #3)**
+- BCMA CAR-T pilot in multi-refractory primary ITP (EHA Sunday) — AJMC summary — **CHOSEN (headlines #4)**
+- BIO International Convention 2026 (San Diego, June 22-25) industry calendar setup — **CHOSEN (headlines #5)**
+- J&J MonumenTAL-3 GPRC5D bispecific Phase 3 in RRMM — **DISCARDED** (already covered in 06-13 Saturday headlines)
+- Foresite Capital exit from Parabilis (June 10) — **DISCARDED** (Parabilis IPO covered in 06-10 spotlight + 06-12 headlines context)
+- Karyopharm SENTRY initial selection notice (June 2) — already aged out, used full Sunday readout instead
+- BioNTech 1860 manufacturing layoffs — **DISCARDED** (May 5 announcement, not fresh)
+- Amylyx LUCIDITY post-bariatric hypoglycemia (Q3 readout) — **DISCARDED** (no fresh data, just timeline)
+- DemeRx ibogaine IND clearance — **DISCARDED** (April news, off-focus for Calibr therapeutic interests)
+
+**Picked items audited in full text:** SENTRY data via GlobeNewswire press release (full read); MonumenTAL-3 verified against BioSpace (used only for confirming the duplicate-coverage check); SVR35 + Abs-TSS + OS HR figures cross-referenced across PRNewswire, Yahoo Finance Karyopharm release, and Hematology Advisor.
+
+**Failed sources:** Endpoints News (403 across multiple endpoints); AJMC late-breakers article (403); used Google `site:` queries as fallback. No Cloudflare-blocked items were the dominant pick, so no abstract-only summaries.
+=== 2026-06-15T03:33:50-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-16T03:10:04-07:00 start calibr-briefing ===
+Both episodes shipped and committed. Final summary follows.
+
+---
+
+**Calibr-Skaggs Daily Briefing — Tuesday June 16, 2026 — Run Complete**
+
+Two episodes published, audio uploaded to R2, feed updated, single commit landed locally (orchestrator will push).
+
+- **Headlines** (7m 11s, 3.4 MB): Spyre SPY002 anti-TL1A Phase 2 SKYLINE Part A win; Neumora navacaprant Phase 3 KOASTAL-2/-3 failure + 35% layoffs; Adaptive Biotechnologies MRD/Immune Medicine separation + $250M converts; CMS proposed subQ "evergreening" closure (Keytruda/Opdivo/Tecentriq/Ocrevus); AstraZeneca Truqap PTEN-deficient mHSPC approval.
+- **Spotlight** (9m 47s, 4.7 MB): Spyre SPY002 + the anti-TL1A class as the next IBD wave — TL1A/DR3 biology, YTE-modified extended-half-life platform, competitive landscape (Merck/Roche/Sanofi-Teva/AbbVie/Absci), read-through to Calibr (platform-spinout validation, combination-medicine thesis, single-target dual-mechanism = MASH biologic ambition).
+
+**Candidate funnel (sources scanned for Tue June 16):**
+- Fierce Biotech homepage — scanned, no June 16-specific items beyond layoff tracker + Neumora coverage
+- Fierce Pharma homepage — scanned, Big-Pharma-CEO-pay roundup + Welireg/Truqap/Tzield follow-up
+- BioPharma Dive homepage — scanned, 6 June-16-dated items
+- STAT News biotech — scanned, latest dated June 15 (no June 16 items visible from public page)
+- Endpoints News — HTTP 403 from this IP, one retry also 403, used WebSearch cache to locate items
+- WebSearch — surfaced June 15-16 catalysts (Spyre, Neumora, Adaptive, CMS rule)
+
+**Shortlist after relevance filter:**
+- Spyre SPY002 Phase 2 SKYLINE Part A — Spyre press release / BioSpace / Fierce Biotech — **CHOSEN spotlight + headline #1**
+- Neumora navacaprant Phase 3 KOASTAL-2/-3 miss + 35% layoffs — Fierce Biotech / BioSpace — **CHOSEN headline #2**
+- Adaptive Biotechnologies MRD/Immune Medicine separation + $250M converts — GlobeNewswire / StockTitan — **CHOSEN headline #3**
+- CMS proposed rule on subQ Keytruda/Opdivo negotiation — BioPharma Dive / Healthcare Dive — **CHOSEN headline #4**
+- AstraZeneca Truqap PTEN mHSPC FDA approval (Jun 12, follow-up coverage Jun 15-16) — FDA / AstraZeneca / Medscape — **CHOSEN headline #5**
+- J&J Talvey/Darzalex Faspro follow-up — discarded, MonumenTAL-3 already covered in Jun 13 spotlight
+- Lilly Ajax JAK2 EHA Saturday follow-up — discarded, already covered in Jun 14 episodes
+- Merck Welireg + Keytruda QLEX adjuvant RCC (Jun 12) — discarded, prior episodes
+- Intellia HAELO additional EAACI data + NEJM — discarded, presented Jun 13 EAACI
+- Sanofi Tzield pediatric T1D — discarded, covered Jun 14
+- Climb Bio CLYM116 ERA 2026 — discarded, Jun 5 (old)
+- UCB-Candid Therapeutics — discarded, May 3 (old)
+- Serif Biomedicines launch — discarded, April 21 (old)
+- Foresite portfolio scan — no June 14-16 portfolio news beyond Parabilis (already covered) and Candid (May)
+
+**Reading depth:**
+- Full text fetched for Spyre SPY002 press release (BioSpace) and Spyre's own approach page (YTE platform details) for spotlight
+- Tulisokibart NEJM Artemis-UC numbers fetched for cross-trial comparison
+- Headlines tail items (Adaptive, CMS rule, Truqap) verified via press-release-grade summaries
+=== 2026-06-16T03:34:58-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-17T03:10:09-07:00 start calibr-briefing ===
+Episode shipped successfully. 
+
+**Calibr-Skaggs Daily Briefing — Wed June 17, 2026**
+
+Spotlight: **Merck + Protillion Biosciences drug-discovery collaboration** (announced June 16, up to $510M milestones + undisclosed upfront for AI-driven antibody design). Unpacked the Prot-MaP platform (tethered transcription/translation on Illumina sequencing flow cells, ~1M protein variants per 48-hour experiment), Merck's milestone-per-program structure vs Generate-Novartis-style platform-wide licenses, the 3-layer competitive map (Model: Xaira/Generate/Iambic; Assay: Absci/AbCellera/Protillion; Integrated: Absci ABS-101 anti-TL1A Ph 1), and read-through to Calibr (antibody-platform spinout-model thesis extended one layer deeper from yesterday's Spyre/Paragon spotlight; pH-dependent sweeping + multi-target specificity map onto Calibr MASH biologic ambitions; Spyre's empirical YTE trick now systematizable via Prot-MaP).
+
+Headlines added: Lilly acquires 4E Therapeutics (Austin TX, MNK-eIF4E peripheral pain), Altaris take-private of Simulations Plus for $375M (PE roll-up of AI drug-discovery software with Chemical Computing Group), Edgewise EDG-7500 Phase 2 CIRRUS-HCM Part D positive (sarcomere modulator, no LVEF drops, Phase 3 Q4), and Moderna MFLUSIVA favorable FDA briefing docs ahead of June 18 VRBPAC.
+
+**Candidate funnel (sources scanned for Tue June 16 – Wed June 17):**
+- Fierce Biotech homepage — scanned, 8 June-16-dated items
+- Fierce Pharma homepage — scanned, 2 June-16-dated + 1 June-17-dated (PwC growth projection)
+- BioPharma Dive homepage — scanned, articles not date-stamped on homepage, individual articles confirmed via WebSearch (Lilly/4E, Moderna FDA briefing)
+- STAT News biotech — scanned, 2 June-16-dated + 1 June-17-dated (China VC investment commentary, gated)
+- Endpoints News — HTTP 403 from this IP (one retry also 403), used WebSearch to triangulate
+- GEN — scanned, only event listing for June 17
+- Direct Fierce Biotech article URLs (Lilly/4E, Altaris/SLP, Merck/Protillion, Edgewise, Adaptive) — HTTP 403 from this IP, fell back to WebSearch + BusinessWire/GEN press releases
+
+**Shortlist after relevance filter:**
+- Merck-Protillion $510M biobucks AI protein-design collaboration — BusinessWire / GEN / Fierce Biotech — **CHOSEN spotlight + headline #1**
+- Lilly acquires 4E Therapeutics (non-opioid pain, MNK-eIF4E) — Newswise / BioPharma Dive / Yahoo / WSGR — **CHOSEN headline #2**
+- Altaris Capital take-private of Simulations Plus $375M — BusinessWire / Yahoo / TipRanks — **CHOSEN headline #3**
+- Edgewise EDG-7500 Phase 2 CIRRUS-HCM Part D positive — BioSpace / PR Newswire / BioWorld — **CHOSEN headline #4**
+- Moderna MFLUSIVA mRNA flu favorable FDA briefing ahead of June 18 VRBPAC — Yahoo / BioSpace / BioPharma Dive — **CHOSEN headline #5**
+- Adaptive Biotechnologies MRD/Immune Medicine separation — Fierce Biotech / TipRanks — **discarded, already covered in yesterday's June 16 episode**
+- Biogen pipeline-transformation VC-mindset feature — Fierce Biotech — discarded, thematic not catalytic
+- FDA-MHRA liaison program — Fierce Pharma — discarded, low strategic content
+- PwC M&A growth projection June 17 — Fierce Pharma — discarded, too generic
+- Moderna new CCO from Novartis — Fierce Pharma — discarded, executive move
+- Verge Labs AI for neurology clinical trials — STAT — discarded, lower priority than 5 chosen items
+- Spyre SPY002 follow-up coverage June 16 — discarded, fully covered in yesterday's spotlight
+
+**Reading depth:**
+- Full text fetched for Merck-Protillion BusinessWire press release equivalent via GEN article + Protillion company website (spotlight subject)
+- Newswise + BioPharma Dive article fetched for Lilly/4E mechanism + deal context
+- BusinessWire/Yahoo summary fetched for Simulations Plus take-private terms
+- Edgewise CIRRUS-HCM Part D top-line data confirmed via BioSpace/PR Newswire press-release-grade summary
+- Moderna FDA briefing-document content verified via BioSpace + Yahoo Finance + BioPharma Dive coverage
+- Xaira/Generate/Absci competitive-context verified via Geekwire/Fierce Biotech founding coverage to support competitive-landscape thread in spotlight
+=== 2026-06-17T03:26:07-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-18T03:10:12-07:00 start calibr-briefing ===
+Both episodes shipped. Summary for cron.log audit:
+
+**Calibr-Skaggs Daily Briefing 2026-06-18 — published**
+
+Episodes:
+- Headlines (491s / 3,930,741 B) — Thursday roundup, 5 items
+- Spotlight (672s / 5,372,700 B) — uniQure AMT-130 Huntington's BLA acceptance
+
+Audio published to R2 (`ai-nuggets-episodes` bucket); feed.xml updated and validates as XML; single commit `1327d85` made via flock-serialized `git commit` (no push, orchestrator handles that).
+
+**Candidate funnel:**
+
+Sources surveyed: STAT News, Fierce Biotech, BioPharma Dive, Endpoints (via WebFetch + targeted WebSearch). Endpoints homepage WebFetch returned 403; substituted with WebSearch for individual deal/readout confirmations. No other source-side failures.
+
+Substantive shortlist (post-filter):
+- uniQure AMT-130 Huntington's BLA Q3 2026 — FDA accepts 3-yr Phase 1/2 data (globenewswire 2026-06-17) **← SPOTLIGHT + headline #1**
+- Jazz/AbCellera TCE multispecific antibody collab, $56M up / $792M per program biobucks (biopharmadive, prnewswire 2026-06-17) **← headline #2**
+- Kardigan upsized $400M IPO at $16/share, KARD (biopharmadive, bloomberg 2026-06-18) **← headline #3**
+- F2G/Shionogi olorofim Ph 3 OASIS positive non-inferiority vs AmBisome in invasive aspergillosis (globenewswire 2026-06-18) **← headline #4**
+- Vedana Therapeutics $46M Series A stealth launch — PACAP + dual PACAP/CGRP migraine antibodies (biospace, biopharmadive 2026-06-17) **← headline #5**
+- Moderna mFlusiva VRBPAC adcomm — meeting today, outcome not yet available at publish time; covered yesterday on briefing-doc release — dropped
+- GSK-Nuvalent $11B M&A — already spotlighted 2026-06-09; dropped
+- Eli Lilly / 4E Therapeutics — covered in 2026-06-17 headlines; dropped
+- Edgewise EDG-7500 Ph2 CIRRUS-HCM — covered in 2026-06-17 headlines; dropped
+- Daiichi Sankyo ADC strategy (Tsai) — feature piece, not a discrete event; dropped
+
+All 5 picked items opened in full via WebFetch / WebSearch result extracts; uniQure spotlight cross-checked against globenewswire press release + September 2025 36-month topline + 2022 voluntary high-dose pause history.
+=== 2026-06-18T03:25:23-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-19T03:10:06-07:00 start calibr-briefing ===
+**Calibr-Skaggs Daily Briefing 2026-06-19 — published**
+
+Two episodes generated, audio uploaded to R2 (`ai-nuggets-episodes` bucket), feed.xml updated and validates as XML, single commit `54bfd0f` made via flock-serialized `git commit` (no push, orchestrator handles that).
+
+**Headlines (484s):** Moderna mFlusiva VRBPAC unanimous 9-0 endorsement (lead/spotlight tease) + Biogen–RayThera $1B preclinical immunology M&A + cAMPfield $180M Series A prifemilast oral PDE4B for IBD + FDA Merck Capvaxive pediatric expansion + Eli Lilly 340B denial enforcement.
+
+**Spotlight (684s):** Moderna mFlusiva mRNA-1010 — mechanism (LNP-mRNA HA + Spikevax-platform agility + immunosenescence framing), Phase 3 P304 (N=40,805, 26.6% rVE 50+, 27.4% rVE 65+, strain-level breakdown, Fluzone HD antibody bridge), regulatory arc (Feb 2026 RTF → days-later reversal → split standard/accelerated BLA → up-to-800K confirmatory → Makary/Prasad departures → June 18 VRBPAC + Aug 5 PDUFA), competitive map (Pfizer 34.5% rVE with secondary miss / Sanofi retreat / GSK Ph 1 / $7.5B US adult flu market / $3B 65+ enhanced), and three Calibr read-throughs (FDA posture-shift template for switchable-CAR-T rare indications; mRNA respiratory franchise validation accelerates adjacent LNP modalities including in-vivo gene-edit-delivered CAR-T; durable-immunization-vs-disease-modification framing paired with Wednesday's uniQure AMT-130 — regulatory frontier widening at both ends of durability spectrum).
+
+**Candidate funnel:**
+
+Sources scanned (June 18 evening / June 19 morning):
+- Fierce Biotech homepage — 5 top items, all relevant; 4 substantive (Moderna mFlusiva, Biogen–RayThera, Kardigan IPO [covered yesterday], F2G/Shionogi olorofim [covered yesterday], cAMPfield $180M Series A)
+- BioPharma Dive homepage — 5 items, full overlap with Fierce + UniQure (covered yesterday)
+- Fierce Pharma homepage — 4 items: Pfizer CFO Denton departure (light), oral Wegovy traction (light), Merck Capvaxive pediatric expansion (selected), Aurobindo/Lannett FTC divest (light)
+- STAT pharma — 3 items: VRBPAC vote, Lilly 340B (selected), Cambrian longevity (light preclinical, dropped)
+- Endpoints News — homepage 403 from this IP, search backfill used; surfaced same lineup
+- Web searches — June 19-specific (Triveni Bio Series C, Roche Lunsumio SC filing, Norwich Xofluza generic, J-Pharma nanvuranlat, Samsung Bioepis/Organon Pyzchiva, Neurizon/Elanco) — all noted but lower-tier vs the June 18 lineup
+
+Substantive shortlist:
+- Moderna mFlusiva VRBPAC unanimous 9-0 — fiercebiotech.com/biotech/moderna-mflusiva-advisory-committee-fda — **CHOSEN (spotlight + headline #1)**
+- Biogen–RayThera $1B — investors.biogen.com/news-releases — **CHOSEN (headline #2)**
+- cAMPfield $180M Series A prifemilast PDE4B IBD — fiercebiotech.com/biotech/campfield-harvests-180m-series-advance-oral-ibd-drug-licensed-newsoara — **CHOSEN (headline #3)**
+- Merck Capvaxive pediatric 2–17 at-risk expansion — merck.com PR — **CHOSEN (headline #4)**
+- Eli Lilly 340B denial enforcement — statnews.com/pharmalot/2026/06/18 — **CHOSEN (headline #5)**
+- Cambrian Bio exercise-mimetic longevity preclinical — dropped (preclinical, not commercially material)
+- Pfizer CFO Dave Denton departure — dropped (org news, not therapeutic)
+- Aurobindo/Lannett FTC divest condition — dropped (generic/M&A admin)
+- Triveni Bio $65M Series C atopic dermatitis bispecific — dropped (mid-tier financing, no Calibr/Foresite tie)
+- Roche Lunsumio SC sBLA acceptance, Norwich Xofluza generic, J-Pharma nanvuranlat, Samsung Bioepis Pyzchiva, Neurizon supply deal — all dropped (incremental, below top-5 bar)
+=== 2026-06-19T03:24:45-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-20T03:10:07-07:00 start calibr-briefing ===
+Commit looks good — feed got 20 lines (the two new items), scripts are 13 and 15 lines (paragraphs separated by blank lines). All four files committed. Pipeline complete.
+
+---
+
+## Run summary
+
+**Calibr Briefing — Sat June 20, 2026 — committed (commit `7aa62b4`).** Orchestrator handles the push.
+
+Two episodes shipped:
+- **Headlines** (~6:16): Utebzi first oral carbapenem FDA approval (preview), Kardigan $400M upsized IPO, cytisinicline PDUFA today, Cambrian/Amplifier ATX-304 at ADA, Amgen-Harbour BioMed patent verdict.
+- **Spotlight** (~11:23): GSK + Spero Therapeutics Utebzi (tebipenem pivoxil hydrobromide) FDA approval — mechanism, PIVOT-PO Phase 3 design and results, the 4-year arc from Spero's 2021 RTF through the GSK partnership and BARDA-backed redesign, competitive/reimbursement landscape, and read-through to Calibr's TB/antibiotic programs (TB Drug Accelerator, sanfetrinem with GSK).
+
+### Candidate funnel
+
+Sources scanned (post-Friday's news cycle on a quiet Saturday):
+
+- **Endpoints News** — homepage 403 from this IP, fell back to STAT + Fierce coverage
+- **Fierce Biotech / Fierce Pharma** — scanned, several items already absorbed by Friday's headlines
+- **BioPharma Dive** — top stories scanned, several already in Friday
+- **STAT (biotech section)** — June 16–18 stories scanned
+- **WebSearch** — multiple targeted queries (FDA actions, deals, IPO, AI-in-DD, Foresite/Calibr)
+- **BioWorld** — closed for Juneteenth, no Friday issue published
+
+Shortlist (after discarding stale items already in Friday's headlines — Moderna mFlusiva, Biogen-RayThera, cAMPfield, Capvaxive, Lilly 340B):
+
+- GSK + Spero Utebzi FDA approval (June 17) — first oral carbapenem — **CHOSEN: lead headline + spotlight**
+- Kardigan $400M upsized IPO (June 17/18) — cardio biotech — **CHOSEN**
+- Achieve Life Sciences cytisinicline PDUFA today (June 20) — first new smoking-cessation Rx in 20 years if approved — **CHOSEN**
+- Cambrian Bio / Amplifier ATX-304 at ADA Scientific Sessions (June 18 STAT) — AMPK activator — **CHOSEN**
+- Amgen ordered to pay $20.2M to Harbour BioMed (week of June 15) — patent verdict, Chinese biotech IP — **CHOSEN**
+- GSK-Nuvalent $10.6B acquisition (June 9) — too old, already in news cycle
+- Apogee-Blackstone $1.3B financing (May 27) — too old
+- Patrick Soon-Shiong/ImmunityBio investigation (June 18 STAT) — investigative piece, less news-shaped
+- Vedana Therapeutics migraine launch — quieter category, dropped for Amgen-Harbour
+
+Full text read in advance: Utebzi spotlight grounded in BioSpace press release detail (PIVOT-PO trial design, success rates, CIs, partnership terms) + FiercePharma reporting on the 2021 RTF arc + GSK milestone structure + Calibr/TB Drug Accelerator + sanfetrinem context. FiercePharma homepage 403 from this IP; Endpoints homepage 403; offset by other reachable sources.
+=== 2026-06-20T03:25:05-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-21T03:20:07-07:00 start calibr-briefing ===
+Pipeline complete. Both episodes shipped — commit `ebe7c0f`.
+
+---
+
+## Run summary
+
+**Calibr Briefing — Sun June 21, 2026 — committed (commit `ebe7c0f`).** Orchestrator handles the push.
+
+Two episodes shipped:
+- **Headlines** (~6:07, 367s / 2,936,207 B): Nortiva Bio + LYNX platform launch (spotlight tease), cytisinicline expected CRL (Adare OAI), Scribe $25M CIRM CRISPR cardiometabolic, Portal Biotechnologies $9M NFX-led, BIO 2026 opens Monday in San Diego.
+- **Spotlight** (~9:35, 575s / 4,601,565 B): Nortiva Bio + LYNX long-acting oral drug delivery platform launch — Innoviva wholly-owned subsidiary built around the Langer/Traverso MIT gastric-retention platform salvaged from Lyndra for $10.2M after Lyndra wound down March 2025 despite positive STARLYNG-1 Phase 3 PK readout on once-weekly oral risperidone; marquee advisory board (Langer chair + Traverso + Janet Woodcock + Galeota + Braunstein + Kornowski); Gates-funded once-monthly oral contraceptive as lead; dual-track partnership channel; read-through to Calibr TB and antibiotic programs where adherence is the dominant cure/resistance lever.
+
+Audio published to R2 (`ai-nuggets-episodes` bucket); feed.xml updated and validates as XML (138 items); single commit made via flock-serialized `git commit`.
+
+### Candidate funnel
+
+Sources scanned (Friday evening / Saturday / Sunday morning over a typically quiet weekend cycle):
+
+- **Fierce Biotech** — homepage scanned; latest items still dated June 18
+- **BioPharma Dive** — homepage scanned; latest items June 18 (Moderna mFlusiva, Kardigan, Biogen-RayThera, cAMPfield already covered Wed–Fri)
+- **Fierce Pharma** — homepage scanned; June 18 items (Aurobindo/Lannett, Pfizer CFO, Capvaxive all in Friday's roundup)
+- **STAT News** — biotech section; June 18 Patrick Soon-Shiong/ImmunityBio pancreatic-cancer investigative piece and Cambrian longevity already absorbed
+- **Endpoints News** — homepage 403 from this IP, fell back to search-based discovery
+- **BusinessWire / BioSpace / StockTitan / SEC** — direct press-release surface for new launches
+- **WebSearch** — multiple targeted queries (PDUFAs, deals, AI-in-DD, Foresite/Calibr-relevant, BIO 2026 preview)
+
+Shortlist (after discarding items already in Wed/Thu/Fri/Sat headlines — Moderna mFlusiva, Biogen–RayThera, cAMPfield, Capvaxive, Lilly 340B, Utebzi, Kardigan, Cambrian/Amplifier, Amgen–Harbour BioMed, cytisinicline preview):
+
+- Nortiva Bio + LYNX launch (June 18, Innoviva subsidiary; Langer/Traverso platform; Gates-funded contraceptive; Janet Woodcock advisor) — **CHOSEN: lead headline + spotlight**
+- Cytisinicline PDUFA outcome window (Saturday June 20; pre-telegraphed CRL on Adare OAI from April 15 press release) — **CHOSEN: headline #2**
+- Scribe Therapeutics $25M CIRM award (June 18; STX-1200 Lp(a) + STX-1400 triglycerides preclinical CRISPR programs) — **CHOSEN: headline #3**
+- Portal Biotechnologies $9M NFX-led + DARPA expansion (June 18/19; mechanoporation cell engineering platform) — **CHOSEN: headline #4**
+- BIO International Convention opens Monday San Diego (June 22–25; ~20K attendees + ~70K scheduled partnering meetings) — **CHOSEN: headline #5**
+- Patrick Soon-Shiong / ImmunityBio STAT investigation (June 18) — dropped (already aged into prior cycle; covered as drop on Saturday)
+- Achieve Q1 2026 board appointments / business updates — dropped (already absorbed)
+- Pfizer CFO departure — dropped (org news, not therapeutic)
+- Aurobindo/Lannett FTC divest condition — dropped (generic/M&A admin)
+- Revolution Medicines daraxonrasib NEJM publication — dropped (May 31 ASCO, too old)
+- ENDO 2026 GLP-1/movement reduction data (June 13–16) — dropped (already aged)
+
+Full text read in advance: Nortiva spotlight grounded in BusinessWire press release detail (platform mechanism, advisor list, leadership), BioSpace expanded coverage (leadership team + advisory board), Lancet Psychiatry / multiple sources on Lyndra STARLYNG-1 Phase 3 risperidone PK comparability readout and STARLYNG-2 safety study gating, FierceBiotech reporting on Lyndra wind-down chronology, Innoviva $10.2M acquisition terms from FierceBiotech / Endpoints. Achieve Life Sciences CRL pre-announcement grounded in April 15 operational-progress press release (Adare technology transfer + OAI classification + Q4 2026 resubmission + H1 2027 launch). Sources for Scribe (BusinessWire), Portal (BioSpace / press), and BIO 2026 (bio.news) confirmed via direct fetches and structured search. FiercePharma + Endpoints homepages 403 from this IP; offset by other reachable sources.
+=== 2026-06-21T03:38:16-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-22T03:20:11-07:00 start calibr-briefing ===
+Both episodes shipped. Final summary for the cron log:
+
+```
+=== CALIBR-BRIEFING 2026-06-22 ===
+
+Episodes committed (orchestrator will push):
+- Headlines: 2026-06-22-pharma-headlines.mp3 (237s, 1.9MB)
+- Spotlight: 2026-06-22-insilico-sk-biopharm-spotlight.mp3 (412s, 3.3MB)
+
+Audio: Mistral voxtral-mini-tts-2603 / en_paul_neutral (primary, no fallback)
+R2: both uploaded to ai-nuggets-episodes bucket
+Feed: validated, 2 items prepended
+
+Spotlight pick: Insilico Medicine + SK Biopharmaceuticals up-to-$2.5B AI-CNS
+deal announced this morning at BIO 2026 San Diego opening — Insilico's
+largest APAC deal ever; 3rd $2B+ AI platform deal of 2026; first commercial
+follow-through after Phase 2a rentosertib publication in Nature Medicine
+early June; heavily back-loaded ($18M upfront against $2.5B+ ladder = settled
+~0.5–1% upfront ratio for 2026 AI-platform deals).
+
+=== CANDIDATE FUNNEL ===
+
+[Scanned across BIO opening news, AI-drug-discovery beat, Foresite portfolio,
+Calibr/Scripps/TB anti-infectives, weekend pharma deals + clinical readouts.]
+
+Substantive shortlist (post-relevance-filter):
+
+* Insilico Medicine + SK Biopharmaceuticals AI-CNS partnership ($2.5B+, BIO opening
+  June 22) — https://www.fiercebiotech.com/biotech/insilico-lands-heavily-backloaded-25b-ai-drug-discovery-deal-sk-biopharm — CHOSEN AS SPOTLIGHT + HEADLINE #2
+* BIO International Convention 2026 opens June 22 San Diego, ~70K partnering
+  meetings — https://convention.bio.org/landing — HEADLINE #1
+* AbbVie nearing ~$11B Apogee Therapeutics acquisition (zumilokibart anti-IL-13)
+  https://firstwordpharma.com/story/7633713 — HEADLINE #3
+* Sanofi replaces head of R&D today (Garijo reorganization) —
+  https://www.fiercebiotech.com/biotech/sanofi-replaces-rd-chief-new-ceo-seeks-kickstart-pipeline
+  — folded into BIO headline
+* Biogen-RayThera up to $1B (June 17, Foresite Capital Series A co-lead exit) —
+  https://investors.biogen.com/news-releases/news-release-details/biogen-expands-immunology-pipeline-agreement-acquire-raythera
+  — HEADLINE #4 (Foresite portfolio relevance)
+* MoonLake sonelokimab VELA Phase 3 Week 52 in HS (June 21) — HiSCR-75 67%, HiSCR-100 33% —
+  https://www.globenewswire.com/news-release/2026/06/21/3314997/0/en/MoonLake-Announces-Week-52-Results-of-Sonelokimab-from-its-Phase-3-VELA-Program-in-Hidradenitis-Suppurativa-and-Confirms-Investor-Day-on-June-22-2026.html
+  — HEADLINE #5
+* Calibr-Skaggs $5.1M NIAID grant for LAI entecavir (HIV-HBV co-infection, June 16)
+  https://www.scripps.edu/news-and-events/press-room/2026/20260616-calibr-nih-award.html
+  — HEADLINE #6 (in-house)
+* Antengene-K2/MPM ATG-106 CDH6×CD3 TCE license ($20M up + $960.5M, BIO opening today)
+  — not picked (TCE landscape already covered via AbCellera-Jazz)
+* Jazz-AbCellera ~$4B TCE pact (June 17) — context, not picked
+* Definium DT120 (LSD) Phase 3 EMERGE topline today — not picked (psychedelics
+  outside Calibr core focus areas)
+* Insilico-Lilly $2.75B March, Lilly-Profluent $2.25B April — context only, used
+  as comps in spotlight
+* Recursion REC-1245 RBM39 Phase 1 update at Goldman conference — context only
+* Tune Therapeutics TUNE-401 EASL HBV epigenetic silencer — May 30 (older)
+* Eikon Therapeutics ASCO 2026 oncology pipeline — May 30 (older)
+* Telitacicept (Vor Bio licensee RemeGen) China Sjögren's approval June 8 — older
+
+Sources scanned: Fierce Biotech, Fierce Pharma, Endpoints, STAT, BioPharma Dive,
+GenEng News, Clinical Trials Arena, BIO newsroom, Insilico/SK Biopharm press,
+Scripps Calibr news, Foresite portfolio company IR. No source-side outages.
+ADA 2026 confirmed as June 5-8 (NOT June 20-23 as prompt suggested) — meeting
+closed two weeks ago, not in this window.
+```
+=== 2026-06-22T03:36:39-07:00 done  calibr-briefing (exit 0) ===
+=== 2026-06-23T02:20:06-07:00 start calibr-briefing ===
+Episodes published. Commit `0c398c3`. Orchestrator will push.
+
+## Candidate funnel — 2026-06-23 (BIO Day 2)
+
+**Sources surveyed:** Fierce Biotech homepage + Fierce Pharma homepage + BioPharma Dive homepage; targeted searches across STAT, Endpoints (homepage 403 — endpts.com → endpoints.news), GlobeNewswire/BusinessWire press releases, AbbVie IR, BIO Convention schedule, Foresite Capital news.
+
+**Shortlist (substantive, after discarding overlap with already-shipped 6-22 items):**
+- **AbbVie agreed to acquire Apogee Therapeutics for $10.9B all-cash** ($135.11/share, 49% premium; zumilokibart half-life-extended anti-IL-13) — biopharmadive.com/news/abbvie-apogee-acquire-zumilokibart-eczema-drugs — **CHOSEN (spotlight + headline #1)**
+- CARsgen NMPA approval for satri-cel (CLDN18.2 CAR-T in advanced gastric/GEJ) — world's first solid-tumor CAR-T — biospace.com/press-releases/carsgen-announces-approval-of-satri-cel — headline #2
+- Definium DT120 LSD Phase 3 Emerge in MDD (8.1pp placebo-adjusted MADRS at Wk6) — statnews.com/2026/06/22/definium-lsd-dt120-major-depression-phase-3-data — headline #3
+- Merck tulisokibart ATLAS-UC Ph3 win (first anti-TL1A Ph3 in UC) + Bionyra Pharma $165M launch with TL1A + TL1A×IL-23p19 bispecific from TrueLab — merck.com/news/atlas-uc + biospace.com/press-releases/bionyra-pharma-launches — headline #4 (consolidated)
+- FDA reverses Regenxbio NAVSUNLI CRL (RGX-121 Hunter syndrome accelerated approval) — ir.regenxbio.com/news-releases — headline #5
+- HHS Operation Trial Blazer (Phase 1 compression + RTCT proof-of-concept) — fda.gov/news-events/press-announcements + biospace.com/fda/hhs-debuts — headline #6
+- Jazz-AbCellera $4.1B T cell engager partnership — already June 17, stale for today
+- Takeda zasocitinib LATITUDE-Atlas Ph3 head-to-head vs Sotyktu — covered in prior episode
+- Exelixis zanzalintinib STELLAR-303 disappointment — covered in prior episode
+
+**Source failures:** endpts.com 403 (Endpoints behind anti-bot wall). Worked around with Fierce + BioPharma Dive + STAT.
+
+**Picked:** AbbVie–Apogee spotlight (largest immunology bolt-on of the cycle, directly extends Spyre-LAI thesis and Calibr LAI platform read-through; deal was previewed yesterday as rumor and is now confirmed at $10.9B); six-headline roundup as listed.
+=== 2026-06-23T02:36:58-07:00 done  calibr-briefing (exit 0) ===

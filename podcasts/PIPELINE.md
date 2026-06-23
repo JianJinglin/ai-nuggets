@@ -1,11 +1,12 @@
 # Production pipeline (shared)
 
 This file documents the production mechanics shared by every podcast under
-`podcasts/<slug>/`. The runner (`scripts/run_all_shows.sh`) prepends it to
-each show's `PROMPT.md` before piping to Claude. Each show's PROMPT.md
-specifies its slug, audience, search strategy, episode format, script
-filename convention, and commit-message prefix; this file handles
-everything after the script content has been written.
+`podcasts/<slug>/`. The runner (`scripts/run_all_shows.sh`) instructs Claude
+to read this file together with each show's `PROMPT.md` at the start of
+every run. Each show's PROMPT.md specifies its slug, audience, search
+strategy, episode format, script filename convention, and commit-message
+prefix; this file handles everything after the script content has been
+written.
 
 ## Source-level failures during search
 
@@ -27,6 +28,83 @@ the run.**
 - Skipping the day is reserved for the case where the *content* bar isn't
   met (no fresh candidates after surveying available sources), not for
   source-side outages.
+
+## Writing the summary
+
+Episode summaries center on **overall significance** of the work and
+the **intuition behind the methodology**. Methodological specifics —
+architecture, datasets, sample sizes, effect sizes, baselines,
+ablations, limitations — surface **only when they materially change
+the significance-or-intuition take**. If a detail doesn't change how
+a listener should think about the work, leave it out. The audience is
+working scientists who can read the paper themselves; the value of
+the show is the take, not the recap.
+
+### Read the source in full before drafting
+
+Title + abstract are enough to *select* an item but often not enough
+to *summarize* it accurately. Abstracts compress or omit the actual
+mechanism, the regime where the method works, the scale of the
+experiment, and the specific result that makes the work interesting.
+Fetch the full text of each pick before drafting so the summary is
+grounded in what the paper actually shows, not in what the abstract
+gestures at.
+
+Read with the depth your summary requires:
+
+- **Single-item / spotlight items** (biomedical-agentic-ai's daily
+  pick, justice-biotech-brief's daily pick, calibr-briefing's
+  spotlight, each paper in scripps-biomed-brief): full text is
+  mandatory.
+- **Multi-item shows** (receptor-and-reason, calibr-briefing
+  headlines): full text is mandatory for the lead/opener and for any
+  item where the abstract leaves a material question about
+  significance. Tail items getting a 30–60-second mention can be
+  abstract-only when the abstract is self-contained.
+
+Fetch order by source type:
+
+- **bioRxiv / medRxiv**: run `scripts/fetch_preprint.py <url-or-doi>`.
+  `www.biorxiv.org` is behind Cloudflare and 403s every direct fetch
+  (HTML, PDF, JATS XML) — `WebFetch` against those URLs hits the same
+  wall and was the cause of the daily run's silent failures. The
+  helper tries three Cloudflare-bypassing channels in order:
+    1. `r.jina.ai` reader proxy on the `.full` HTML page — renders
+       server-side with a real browser; returns cleaned markdown.
+    2. Europe PMC's `fullTextXML` if the preprint is in EPMC's
+       full-text corpus (lags bioRxiv by months; useful for older work).
+    3. `api.biorxiv.org` metadata + abstract — always reachable
+       (API subdomain isn't behind Cloudflare), but body-less.
+  When the helper falls through to channel 3 it prints a note to stderr
+  saying so. Treat that as "abstract-only" per the depth rules above —
+  prefer dropping the item unless it's a clearly dominant pick. A common
+  abstract-only case is a preprint posted in the last ~12–36h: bioRxiv
+  hasn't finished rendering the body HTML yet. Use the DOI prefix the
+  details API returned (`10.1101/` vs. `10.64898/`; see "Paper-link URLs"
+  below) — a wrong prefix yields "no record for this DOI" from every
+  channel.
+- **arXiv**: `WebFetch https://arxiv.org/pdf/<id>` — the PDF
+  text-extracts cleanly. Use `abs/<id>` only if the PDF endpoint
+  stalls.
+- **Published journals**: `WebFetch` the article URL. If it hits an
+  auth wall (`idp.nature.com`, `auth.elsevier.com`, ScienceDirect),
+  check whether the same work has a bioRxiv/medRxiv/arXiv preprint
+  and read that instead. PubMed Central is also worth a shot for
+  NIH-funded work.
+- **Press / product launches**: `WebFetch` the announcement page plus
+  any linked technical companion — white paper, GitHub README, model
+  card, system card, accompanying preprint.
+
+If the full text is genuinely unobtainable for a pick that requires
+it, prefer **dropping the item and using the next-best candidate**
+over a summary that may misread the work. The exception is a clearly
+dominant item with no close runner-up — in that case, say so in the
+script in one short phrase (e.g., "going off the abstract here — the
+preprint is request-only") so the listener knows the depth of the
+take.
+
+Note in the candidate funnel which items you opened in full vs.
+abstract-only, and which fetches hit auth walls.
 
 ## Writing for audio
 

@@ -982,3 +982,532 @@ Commit: e574810 (pushed by orchestrator)
 
 Sources with gaps: Nature NPP/MP (auth wall), Biol Psych + Neuropharmacology articles-in-press (403), Psychiatric Times (403). All logged; bioRxiv depth (1.4k items) compensated.
 === 2026-06-09T03:39:29-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-10T03:20:11-07:00 start receptor-and-reason ===
+Receptor & Reason episode for 2026-06-10 shipped. Commit `165e1fb`. Orchestrator will handle the push.
+
+**Today's selections (11 items):**
+
+1. (open) **Bristol Mosienko bioRxiv** — Fluoxetine astrocyte cAMP cascade via glial crosstalk (5-HT2B → ATP → microglia → adenosine → A2B) — selected
+2. **Toronto Mississauga Martin bioRxiv** — ACC mu-opioid neurons gate placebo analgesia — selected
+3. **Georgetown Ostroumov bioRxiv** — acute stress VTA-GABA KCC2 potentiates operant learning, CLP290 rescues — selected
+4. **Purdue Chubykin NPP** — vlPAG GABAergic neurons mediate fentanyl withdrawal hyperalgesia — selected
+5. **Ohio State Gu NPP** — Cannabidiol restores sleep + reduces seizures in Angelman model — selected
+6. **UNC Won/Anton bioRxiv** — SCZ CRISPR-CROP-seq converges on ciliary programs — selected
+7. **Mayo Springer/Fiesel bioRxiv** — PINK1 astrocyte non-cell-autonomous PD neuronal death — selected
+8. **Weill Cornell Gabr bioRxiv** — ILT3/LILRB4 small-molecule LT12 for AD — selected
+9. **Minnesota Widge bioRxiv** — Right dorsal PFC pathways carry VCVS DBS cognitive-control benefit — selected
+10. **Mount Sinai Huang bioRxiv** — LinkD agentic drug repurposing, propranolol/carvedilol prostate cancer — selected
+11. (close) **arXiv 2606.10796** — Dep-LLM training-free depression diagnosis — selected
+
+**Source funnel:** bioRxiv 244+220+130+102+282+266+38 = 1,282 papers across the 7-day window paginated; strict-keyword shortlist 197 → 167 after dedup; ~24 abstracts inspected in detail. NPP scraped (latest 20 in 2026, 8 within window). arXiv cache (13,986 lines) → 28 agentic-bio candidates in window; selected one not already shipped yesterday. All Tier 1-3 sources responded normally — no source-level failures.
+
+Duration 910s (15:10), 7.28 MB. Feed XML validated; dedup ledger appended.
+=== 2026-06-10T03:38:53-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-11T03:30:16-07:00 start receptor-and-reason ===
+Episode shipped. Commit `0db5fe0` on `main`; orchestrator handles push.
+
+**Candidate funnel:**
+
+bioRxiv (last 7 days, 2026-06-04 to 2026-06-11): 1,630 total preprints scanned across 17 paginated pages, 510 collected (with 95 duplicates from version updates), filtered to 147 neuro/pharm-relevant items after dedup against the shipped ledger (293 keys), narrowed to ~12 substantive candidates by receptor/psychopharm/drug-discovery signal.
+
+arXiv (cached daily feed, q-bio supercategory + cs.AI/CL/MA): 16 agentic/LLM + bio candidates in the 7-day window after dedup; top ~5 reviewed in full.
+
+Nature journals (NPP/Mol Psych/Bio Psych etc.): partial coverage — Nature URLs redirect to idp.nature.com for auth, so I worked from search hits + abstracts rather than the full article listings. One NPP item from June 8 was flagged but not selected.
+
+Psychiatric Times: searched for items dated June 4–11; site returned 403 on direct fetch so I worked from search snippets and one BioSpace press release for Autobahn elunetirom.
+
+**Shortlist (all from last 7 days, all fresh against shipped.jsonl):**
+
+- Autobahn elunetirom Phase 2 AMPLIFY-BD (Psychiatric Times, June 4) — **chosen, opener**
+- Karlin/Definium DT120 ODT lysergide tartrate accelerated FDA action (Psychiatric Times, ~June 10) — **chosen**
+- Deakin (Panizzutti) BD iPSC cortical-network TLR signaling — **chosen**
+- MGH (Osorio) ASD MEG cortical E/I balance age × region — **chosen**
+- UCSD (Grover) Drosophila PPM3 dopamine multi-timescale learning — **chosen**
+- Vanderbilt (Kang) SLC6A1 A305V + 4-PBA + gene aug DEE rescue — **chosen**
+- ESPCI (Mourot) α7 nicotinic optonanobody MalAzoCh-C4 — **chosen**
+- Imagine Paris (Deleidi) WNT/bioreactor midbrain DA organoids + α-syn PFF vulnerability — **chosen**
+- Crownlands (Zhu) Gateway 4M-cell olfactory neuron atlas, AD/PD — **chosen**
+- Sheffield (Mortiboys) Leigh + HD mito convergence + A769662 AMPK rescue — **chosen**
+- OmniBioTwin arXiv 2606.11264 (digital twin framework, GLP-1/AD demo) — **chosen**
+- Weill Cornell (Gabr) LILRB4/ILT3 GL-4512 for anti-tumor — skipped (same lab as yesterday's ILT3-AD piece)
+- Radboud (Negwer) Kleefstra whole-brain inhibitory neuron mapping — skipped (no pharm angle)
+- MGH (preclinical AD) pTau217 blood transcriptomics — skipped (biomarker, weaker therapeutic angle)
+- arXiv 2606.11150 ABC-Bench biosecurity — skipped (relevance marginal)
+- arXiv 2606.11675 Lung-R1 — skipped (not CNS)
+
+Audio: 16:18 (978s), 7.82 MB, Mistral voxtral-mini-tts-2603, 10 chunks, no fallback needed. Published to R2 via `scripts/publish_episode.sh` after exporting nvm node bin to PATH (npx wasn't on the default PATH).
+
+Sources:
+- [Autobahn elunetirom Phase 2 in BD](https://www.psychiatrictimes.com/view/new-positive-phase-2-topline-data-on-elunetirom-for-the-treatment-of-bipolar-depression)
+- [Karlin/Definium DT120 ODT accelerated FDA action](https://www.psychiatrictimes.com/view/accelerated-fda-action-for-psychedelics-insights-from-daniel-r-karlin-md-ma)
+- [Autobahn Phase 2 elunetirom topline (BioSpace)](https://www.biospace.com/press-releases/autobahn-therapeutics-reports-positive-phase-2-topline-data-for-elunetirom-in-bipolar-depression-demonstrating-rapid-robust-and-durable-antidepressant-effects)
+=== 2026-06-11T03:50:12-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-12T03:30:05-07:00 start receptor-and-reason ===
+API Error: Claude Code is unable to respond to this request, which appears to violate our Usage Policy (https://www.anthropic.com/legal/aup). Try rephrasing the request in a new session or change your model.
+
+Request ID: req_011CbyDG1fhuCW82wbzA5JkC
+=== 2026-06-12T03:31:41-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-12T03:31:41-07:00 AUP-refusal detected for receptor-and-reason; retrying in 180s ===
+=== 2026-06-12T03:34:41-07:00 start receptor-and-reason (retry 1) ===
+API Error: Claude Code is unable to respond to this request, which appears to violate our Usage Policy (https://www.anthropic.com/legal/aup). Try rephrasing the request in a new session or change your model.
+
+Request ID: req_011CbyDqiJNwCxZYdbQrZdPf
+=== 2026-06-12T03:39:16-07:00 done  receptor-and-reason (exit 0) (retry 1) ===
+=== 2026-06-13T03:30:05-07:00 start receptor-and-reason ===
+Episode shipped. Summary follows.
+
+**Receptor & Reason 2026-06-13 — committed (3d7d58a)**
+
+- Script: `podcasts/receptor-and-reason/scripts/2026-06-13-receptor-and-reason.md` (11 items)
+- Audio: `podcasts/receptor-and-reason/episodes/2026-06-13-receptor-and-reason.mp3` — 6,442,466 bytes, 13:25 (805s), Mistral en_paul_neutral
+- R2: uploaded to `podcasts/receptor-and-reason/episodes/2026-06-13-receptor-and-reason.mp3`
+- Feed: prepended Episode 31 item; XML parses
+- Dedup ledger: appended 11-item record
+- Push: deferred to orchestrator
+
+**Candidate funnel:**
+
+- bioRxiv (neuroscience + pharm/tox + bioinformatics + systems biology, 2026-06-08 → 2026-06-12 inclusive): 1,304 items scanned across 5 days; 175 surviving keyword filter after spurious-match cull. Dedup'd against prior shipped ledger.
+- arXiv (cs.AI/cs.CL/cs.MA/q-bio cache, 2026-06-09 → 2026-06-11): 500 entries scanned; ~30 biomed-relevant; 1 selected (CAREPath was bioRxiv; arXiv yielded no must-include candidate after de-dup).
+- Journals via PubMed (Mol Psych / Neuropsychopharm / Biol Psych / Neuropharm, last 7 days): 22 articles; 4 surfaced for episode.
+- Psychiatric Times: 6 headlines from 2026-06-06 → 2026-06-12; bretisilocin/AbbVie picked (Cannon interview tied to NCT07604558 found via ClinicalTrials.gov API). Source-level failures: Psychiatric Times article pages returned 403 (Cloudflare) on retries; homepage summary + ClinicalTrials.gov substituted. www.biorxiv.org full text 403'd as expected from this host (per memory note) — used bioRxiv MCP get_preprint for full abstracts.
+
+Shortlist (✓ = picked):
+
+- ✓ GluD1 as ACh receptor — doi:10.1038/s41380-026-03675-4 (Mol Psych, Dravid/Texas A&M)
+- ✓ Lower M1 PET in schizophrenia — doi:10.1016/j.biopsych.2026.06.002 (Biol Psych)
+- ✓ Bretisilocin/ABBV-2505 — NCT07604558 + Psychiatric Times Cannon piece
+- ✓ EEG microstates during psilocybin — doi:10.64898/2026.06.09.731183
+- ✓ Thalamic 5-HT2A absence seizures — doi:10.1016/j.neuropharm.2026.111073
+- ✓ PN6047 DOR agonist headache — doi:10.64898/2026.06.09.729278
+- ✓ Tau disaggregator PT-13 — doi:10.64898/2026.06.09.731185
+- ✓ Striatal ACh dynamics PD/L-DOPA — doi:10.64898/2026.06.11.731672
+- ✓ Dynorphin Islands of Calleja AUD — doi:10.64898/2026.06.05.730464
+- ✓ Cannabinoid stress generalization — doi:10.1038/s41380-026-03687-0
+- ✓ CAREPath KG-LLM drug repurposing — doi:10.64898/2026.06.09.731247
+- — Sirtuin 2 / opioid withdrawal aversive memory (Biol Psych) — dropped: niche; ACh-LID + dynorphin-AUD already cover addiction circuits.
+- — Cerebellar Kv2.1 / phencyclidine schizophrenia (Neuropharmacology) — dropped: descriptive only.
+- — NAc D1/D2 valence sex-dependent (Neuropsychopharmacology) — dropped: cannabinoid Mol Psych paper carries the addiction-circuit/sex-difference slot more cleanly.
+- — BMP pathway Parkinson's (bioRxiv 730818) — dropped: striatal ACh + tau disaggregator already carry the neurodegeneration slot.
+- — Cannabidiol CIPN NAPE-PLD (bioRxiv 730909) — dropped: cannabinoid-stress paper carries the cannabinoid slot.
+- — Aversion-resistant alcohol DMS CP-AMPA (bioRxiv 731723) — dropped: dynorphin-Calleja carries the AUD slot.
+- — Sensory stimulation 5-HT/DA spike responses (bioRxiv 731093) — dropped: solid but no clear take.
+- — MDForge agentic MD pipeline (arxiv 2606.12936), MARD DDI prediction (arxiv 2606.12578) — dropped: CAREPath is the stronger comp-pharm pick.
+=== 2026-06-13T03:45:21-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-14T03:30:05-07:00 start receptor-and-reason ===
+Committed. Final summary below.
+
+---
+
+**Receptor & Reason 2026-06-14 — published**
+
+11 items, 17:12 spoken (1032s), 8.26 MB. mp3 uploaded to R2 bucket `ai-nuggets-episodes`; feed.xml updated and validates; ledger appended; committed as `787689b`. Orchestrator will push.
+
+**Final shortlist (all picked):**
+
+- bioRxiv neuroscience: Tonks (CSHL) — PTP1B inhibition in Rett mouse — `doi:10.64898/2026.06.04.730096` ★ **opener**
+- bioRxiv biophysics: Schlessinger (Mount Sinai) — NaCT/SLC13A5 allosteric virtual screen — `doi:10.64898/2026.06.04.730233`
+- bioRxiv neuroscience: Brodski (Ben-Gurion) — BMP polygenic PD + BMP5/7 neurorestoration — `doi:10.64898/2026.06.08.730818`
+- bioRxiv genetics: Wheeler (MGH/Harvard) — somatic CRISPR Msh3 in HD — `doi:10.64898/2026.06.08.730940`
+- bioRxiv biochemistry: Kruse (Harvard Med) — RXFP1 cryo-EM divergent peptide/small-molecule mechanism — `doi:10.64898/2026.06.10.731386`
+- bioRxiv neuroscience: Hohmann (Indiana) — CBD chemo-neuropathic pain via NAPE-PLD/PPAR — `doi:10.64898/2026.06.08.730909`
+- bioRxiv neuroscience: Bauer/Boehm (IU Indianapolis) — DMS CP-AMPARs in aversion-resistant alcohol — `doi:10.64898/2026.06.11.731723`
+- Neuropsychopharmacology: Bagot (McGill) — D1/D2 NAc-shell valence, female-only — `doi:10.1038/s41386-026-02460-9`
+- bioRxiv neuroscience: Pathak/Granger/Miller (Dartmouth/MIT) — GABA-A propofol multiscale model + residual-activity biomarker — `doi:10.64898/2026.06.10.731411`
+- bioRxiv pharm/tox: Lyu (Rockefeller) — AlphaFold3 vs DOCK3 sober head-to-head — `doi:10.64898/2025.12.04.692352`
+- arXiv: MDForge agentic MD pipeline design + picomolar CB[7] binder — `arxiv:2606.12916` ★ **closer**
+
+**Candidate funnel:**
+
+- bioRxiv API: pulled 1,316 records across 2026-06-08–2026-06-14 (deduped to 1,285 unique DOIs); 472 in target neuro/pharm/bioinformatics/sysbio/animal-behavior categories not already shipped; 220 passed pharm/receptor keyword tagging; ~80 substantive shortlist (saved to `/tmp/rr-search/biorxiv-shortlist.txt`). Selected 8 from this set.
+- arXiv cache (`/tmp/ai-nuggets-arxiv-cache.xml`, 500 entries since 2026-06-08): 60 bio+agentic candidates, 48 with pharm/clinical relevance; selected MDForge (`arxiv:2606.12916`) for agentic-AI MD closer. Strong-but-passed: EpiBench (`2606.13602`), MedCTA (`2606.11702`, already covered by Calibr 2026-06-12), Skill-Augmented AI Agents (`2606.11830`).
+- Neuropsychopharmacology RSS: 8 recent items; selected Bagot D1/D2 NAc valence paper. CBD-Angelman (`s41386-026-02462-7`) is shipped 2026-06-10; the Effort-choice rodent task (`s41386-026-02453-8`), VLPAG fentanyl-withdrawal (`s41386-026-02457-4`, shipped 2026-06-10), and oxycodone-craving submedius thalamus (`s41386-026-02459-2`, shipped 2026-06-08) were passed/already in ledger.
+- Molecular Psychiatry & Biological Psychiatry: 403 from Nature/idp.nature redirect + ScienceDirect 403; relied on bioRxiv corpus and NPP RSS feed which worked.
+- Psychiatric Times: 7 items in last 7 days surfaced; "Paying Attention to the Psychopharmacology Pipeline" (06-09) and "Monoamines: A Full House" (06-10) flagged but content behind paywall and not as fresh/specific as preprint shortlist; passed for today.
+- Sources skipped/limited: ScienceDirect Neuropharmacology articles-in-press (403), Molecular Psychiatry article list (Nature idp redirect), bioRxiv full-text HTML (Cloudflare-gated per memory). Mitigations: used bioRxiv MCP for full metadata; abstracts via MCP were rich enough for all picks.
+- Strong candidates considered but passed: mGluR2/3 LY341495 reward (`10.64898/2026.04.18.719355v2`, content unchanged from April v1 — failed substantive-recency test); huntingtin-HAP40 rheostat (`10.64898/2026.06.03.729778`, basic-science angle paired thematically with HD CRISPR but bumped to keep show focused); music for sleep-onset insomnia (`10.64898/2026.06.09.731083`, not pharm-centric); ADMETron SaaS (`10.64898/2026.06.13.732026`, vendor-paper smell); LNP stereochemistry (`10.64898/2026.06.05.730351`, not neuro/CNS).
+=== 2026-06-14T03:53:47-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-15T03:30:06-07:00 start receptor-and-reason ===
+Committed. Final summary follows.
+
+---
+
+**Receptor & Reason 2026-06-15 — published**
+
+11 items, 18:18 spoken (1098s), 8.78 MB. mp3 uploaded to R2 bucket `ai-nuggets-episodes`; feed.xml updated and parses; ledger appended; committed as `188181d`. Orchestrator will push.
+
+**Final shortlist (all picked):**
+
+- Molecular Psychiatry: Hannan/Hensch/Tyagarajan (Zurich + Harvard + MIT) — Adamtsl3 in PV interneurons regulates PNNs/MMP9; adult cKO reopens juvenile ocular-dominance plasticity — `doi:10.1038/s41380-026-03672-7` ★ **opener**
+- bioRxiv neuroscience: Adnp allelic series — HVDAS dosage in cortical neurogenesis + learning — `doi:10.64898/2026.06.10.731333`
+- Neuropharmacology: LC-TH+ → CA1 optogenetic LTP + durable spatial memory via β-adr + D1 + NMDA — `doi:10.1016/j.neuropharm.2026.111072`
+- Biological Psychiatry: Sirt2 dorsal hippocampus actin/MT pathway in opioid-withdrawal aversive memory — `doi:10.1016/j.biopsych.2026.06.001`
+- Neuropharmacology: α-conotoxin LvIC variant α6/α3β4 selectivity, 3 driver residues — `doi:10.1016/j.neuropharm.2026.111070`
+- bioRxiv cell biology: Tau endolysosomal escape — PITT pathway + VPS13C as restriction; cryo-ET shows reversible pores — `doi:10.64898/2026.06.08.731026`
+- bioRxiv neuroscience: MSA-C vs MSA-P α-syn strain homogeneity (negative-result anatomy-not-strain) — `doi:10.64898/2026.06.05.730469`
+- bioRxiv biophysics: A2A in nanodiscs — anionic-lipid clustering shapes GPCR active-state population — `doi:10.64898/2026.06.11.731710`
+- bioRxiv neuroscience: Capsinoid TRPV1 peripheral hypothermia in aged-mouse stroke — `doi:10.64898/2026.06.05.730536`
+- bioRxiv neuroscience: DigiMus connectome-motif spiking framework — `doi:10.64898/2026.06.09.731075`
+- bioRxiv: M3A agentic-AI benchmark for multi-omic discovery (autonomous vs copilot) — `doi:10.64898/2026.06.04.729919` ★ **closer**
+
+**Candidate funnel:**
+
+- bioRxiv API: pulled 1,143 unique-DOI records across 2026-06-09 to 2026-06-15 (7 days, paginated by 30). 506 candidates passed pharm/AI keyword filter after dedup against shipped ledger. ~80-item substantive shortlist by category. Selected 7 from this set.
+- arXiv shared cache (`/tmp/ai-nuggets-arxiv-cache.xml`, 500 entries since ~06-08): 281 bio+AI candidates; 7 neuro/pharm/drug-discovery-focused (GMN4AD, Mental-R1, MOSAIC PD-gait, APCyc cyclic peptides, OCOO-T virtual cell, MARD DDI, pediatric brain-tumor MRI). All passed today — substance not strong enough to compete with the bioRxiv pharm picks, and MARD was already covered by Calibr 2026-06-12.
+- PubMed via Mol Psych / Neuropsychopharm / Biol Psych / Neuropharmacology in last 7 days: ~12 in-range hits beyond already-shipped. Selected 3 (Adamtsl3, Sirt2, LC-CA1 LTP, α-conotoxin = 4 actually). Excluded NPP Effort-choice task (06-10, dopamine modulator screen), Mol Psych Adamtsl3-style PM2.5/AD methylation (06-10), Mol Psych Anxiety-NSSI iTBS (06-09), Mol Psych Plasma proteomics of sleep traits (06-11), Mol Psych FinnGen NDD review (06-12), Neuropharm Cerebellar Kv2.1 PCP (06-12, descriptive only — yesterday's drop list same call).
+- Psychiatric Times: all 9 candidate URLs (ALTO-203, CTX-1301 CRL, esketamine TRD relapse, BXCL501 home agitation, muscarinic SCZ review, Perlis AI-psychopharm, May 2026 pipeline, ketamine+CBT, Monoamines) returned 403 from this host (Cloudflare). Substituted via WebSearch primary-source verification: ALTO-203 traced to a June 2025 Alto press release re-presented at ASCP 2026 — year-old readout, dropped as not substantively fresh; other items not pursued given the strong preprint shortlist.
+- Sources skipped/limited: nature.com (NPP/MP article-list pages auth-redirected to idp.nature.com, NPP RSS worked first-call only), ScienceDirect Neuropharmacology and biologicalpsychiatryjournal.com (403). Mitigations: PubMed via MCP served as the canonical journal source for all four; bioRxiv abstracts via the details API were rich enough for the picks.
+- Strong candidates considered but passed: ConnectoFM (`10.64898/2026.06.06.730367`, EM-connectomics foundation model — DigiMus carries comp-neuro slot more crisply for a behavioral-pharm audience); Sensory stimulation 5-HT/DA spike responses (`10.64898/2026.06.04.729...`, yesterday's drop list still applies); LILRB4 trilogy (3 papers, `10.64898/2026.06.10.731267` + `731269` + `2026.06.05.730341`, oncology immune-checkpoint angle, not CNS-pharm-centric); GPCR conformational equilibria competing biophysics piece (`2026.06.06.730629`, transformer-only state landscape — A2A lipid-nanodisc piece is more directly pharma-relevant); BBB model architecture PD (`10.64898/2026.06.04.730214`, methodological-comparison paper); Adolescent depression naturalistic-film fMRI (`10.64898/2026.06.04.730065`, descriptive); Sirt2 was on yesterday's drop list as "niche" but with today's leaner addiction-circuit slot it earned a spot.
+=== 2026-06-15T03:50:55-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-16T03:30:04-07:00 start receptor-and-reason ===
+Episode shipped. Commit `2fb5f75` pushed locally (orchestrator will push). Final summary follows.
+
+---
+
+## Receptor & Reason — 2026-06-16 (Episode 34)
+
+**Length:** 1082s ≈ 18:02; 8,659,740-byte mp3; 11 items, all fresh (no Tier 4 needed).
+
+### Candidate funnel
+
+**bioRxiv (Tier 1 + Tier 2/3 bioinformatics):**
+- Scanned: 1,335 preprints across 2026-06-09 → 2026-06-16 (full per-day pagination, no sampling).
+- After dedup against shipped ledger (337 prior keys): 1,298 unique preprints.
+- After strict CNS-pharmacology / psychiatric / drug-discovery keyword filter: 117 candidates.
+- After agentic-AI-applied-to-biomedicine filter: 3 candidates.
+- Substantive shortlist (after discarding non-substantive matches; deduped):
+  - **PICKED** psychedelics relax predictive processing — 10.1101/2024.07.03.601959v2
+  - **PICKED** NRXN1 allele-specific monoamine rescue (olanzapine) — 10.64898/2026.02.06.703315v2
+  - **PICKED** KCNQ2/3 in cocaine-seeking — 10.64898/2026.06.14.732187v1
+  - **PICKED** mGluR2/3 antagonist LY341495 reward — 10.64898/2026.04.18.719355v2
+  - **PICKED** CSF1R microglia upstream of NAc MMP-2/9 — 10.64898/2026.06.08.730923v1
+  - **PICKED** MIA + peripubertal two-hit hippocampal E/I — 10.64898/2026.06.13.732070v1
+  - **PICKED** TRPM4 temperature-dependent ligand relocation — 10.64898/2026.05.13.724805v2
+  - **PICKED** tau hyperphosphorylation MT envelope + lysosome trafficking — 10.1101/2025.07.31.667882v3
+  - **PICKED** mutant SOD1 oligodendrocyte myelinic nanochannels ALS — 10.64898/2026.06.09.731100v1
+  - **PICKED** TITAN-BBB multi-modal BBB permeability — 10.64898/2026.02.15.706007v2
+  - JNK regulates β3-GABA-A via GIT1 — 10.1101/2025.01.22.634236v2 (held — overlaps GABA pharm thesis with two-hit picks)
+  - MAG cerebellar autism — 10.64898/2026.06.11.731430v1 (held — neurodev overlaps two-hit pick)
+  - cell-type-selective cortical synucleinopathy — 10.64898/2026.06.08.730454v1 (held — overlapped with prior MSA strain pick)
+  - HERV-W anti-ENV in demyelination — 10.64898/2026.06.10.731326v1 (held — narrower than top-tier)
+  - LC-dlPFC ambiguity-resolution drift — 10.64898/2026.06.10.730879v1 (held — less drugable handle)
+  - DRN/vlPAG 5-HT vs DA aversive responses — 10.64898/2026.06.11.731093v1 (held — overlaps DA-circuit thesis)
+  - tauopathy dendritic spine functional/structural — 10.64898/2026.06.08.730960v1 (held — overlapped with cooperative-MT pick)
+  - SpineAgent multi-agent spine MRI — 10.64898/2026.06.07.730703v1 (held — chose LiteOdyssey for cleaner reasoning-architecture argument)
+  - propolis BBB atomistic MD — 10.64898/2026.06.08.730943v1 (held — TITAN-BBB is more directly drug-discovery-actionable)
+
+**arXiv (Tier 2 agentic AI in biology, cached daily):**
+- Scanned: 500 entries spanning last 7d in cs.AI ∪ cs.CL ∪ cs.MA ∪ q-bio (cache pre-fetched by runner).
+- After agentic-keyword × biomedical-keyword filter: 12 candidates.
+- Substantive shortlist:
+  - **PICKED** LiteOdyssey rare-disease diagnostic agent — arxiv:2606.16149
+  - DeepRoot KG-coordinated multi-agent for therapeutic reasoning over historical medical texts — arxiv:2606.15931 (strong; held for future)
+  - BioMedHop / BioWeave biomedical-reasoning benchmark — arxiv:2606.16211 (held)
+  - Compositional reasoning depth predicts clinical AI failure (EHR QA) — arxiv:2606.16890 (held)
+  - ClinHallu medical-MLLM stage-wise hallucination benchmark — arxiv:2606.14697 (held)
+  - Cloze open platform for human-AI mental-health conversations — arxiv:2606.15033 (infrastructure paper; held)
+  - Medical Heuristic Learning interpretable clinical decision rules — arxiv:2606.16337 (held)
+  - EC-Script LLM-agent affective-trajectory art-therapy narratives — arxiv:2606.16481 (off-thesis; held)
+  - Unified MRI imputation/understanding model — arxiv:2606.16484 (off-thesis)
+  - LLM-as-judge peer-reviewed medical QA — arxiv:2606.15419 (off-thesis)
+  - Misinformation propagation in benign multi-agent systems — arxiv:2606.16710 (not biomed-applied; held)
+  - Battery SOH temporal-contrastive — arxiv:2606.16434 (off-thesis)
+
+**Journals (Tier 1 + Tier 3):** Nature/NPP/MP/Biological Psychiatry/Neuropharmacology/Sciencedirect all returned auth-walled redirects (303 → idp.nature.com) or 403 Forbidden when WebFetched from this host; **proceeded with bioRxiv-rich corpus per source-failure rule** rather than burning the cron window. Psychiatric Times succeeded — surfaced one fresh pipeline item (intranasal esketamine review, 2026-06-15) and one lithium dosing update (2026-06-12); both off-thesis for today's lineup, deprioritized in favor of mechanism-rich bioRxiv leads.
+
+### Header note
+
+Today's lineup is bioRxiv-dominant (10 of 11) because the Nature/Elsevier portals 403'd on the cron host. The neuroscience corpus over the rolling 7d had unusually strong substance — 117 CNS-relevant candidates after strict filtering — so the recall hit from skipping journal portals was modest.
+=== 2026-06-16T03:58:25-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-17T03:30:09-07:00 start receptor-and-reason ===
+Episode published. Final summary follows.
+
+Receptor & Reason 2026-06-17 shipped — 11 items, ~18:50 spoken, mp3 9.04MB uploaded to R2, feed updated as Episode 35, ledger appended (11 fresh items), committed `385bfe8`.
+
+Candidate funnel:
+- bioRxiv (neuroscience + biophysics + pharmacology/toxicology + bioinformatics + genomics + systems biology) — 8-day window 2026-06-10 through 2026-06-17 — 149 keyword-relevant candidates surfaced after category filtering, 11 picked. Top shortlist:
+  - doi:10.64898/2026.06.12.731880 — Buprenorphine restricts MOR conformational landscape (biophysics) — **CHOSEN (lead)**
+  - doi:10.64898/2026.06.12.731811 — Psilocybin vs escitalopram fluctuation-dissipation theorem (neuroscience) — **CHOSEN**
+  - doi:10.64898/2026.06.12.731845 — AI-guided LILRB4 small-molecule inhibitors AD (pharm/tox) — **CHOSEN**
+  - doi:10.64898/2026.06.10.731457 — Schizophrenia developmental liquidity + GABA switch (genomics) — **CHOSEN**
+  - doi:10.1101/2025.09.10.675343 — Spine nanostructure Ecrg4 schizophrenia (neuroscience) — **CHOSEN**
+  - doi:10.64898/2026.06.12.731805 — Mancozeb astrocyte SOCE (pharm/tox) — **CHOSEN**
+  - doi:10.64898/2026.05.29.728816 — α2-adrenergic glymphatic transport (neuroscience) — **CHOSEN**
+  - doi:10.64898/2026.06.13.732026 — ADMETron AI ADMET SaaS (bioinformatics) — **CHOSEN**
+  - doi:10.64898/2026.06.12.731250 — AutoZyme agentic bioinformatics optimization (bioinformatics) — **CHOSEN**
+  - doi:10.64898/2026.06.10.731456 — Plasticity-switching synaptic rules RNN (neuroscience) — **CHOSEN**
+  - doi:10.64898/2026.06.12.731650 — Microglial MyD88 alcohol (negative results, dropped)
+  - doi:10.64898/2026.06.11.731775 — OmicOS agent system (biomedical-agentic-ai pick today, dropped to avoid duplicate framing)
+  - doi:10.64898/2026.06.10.731399 — Graph QSAR PubChem hepatotoxicity (held back as backup)
+  - doi:10.64898/2026.06.13.732043 — MoE-Bind sparse-experts protein binder (held back)
+- arXiv (cached /tmp/ai-nuggets-arxiv-cache.xml, 1.21 MB, q-bio union; rolling 7d) — 31 biomed-agentic candidates. **CHOSEN:** arxiv:2606.17127 (AMPGAN v3 + PepCraft agentic AMP). Notable runner-up: arxiv:2606.18068 (premature diagnostic handoff mitigation) — kept off as clinical-deployment AI, less core to neuropsychopharm focus.
+- Tier 1 journals (Nature/MP/NPP/Biol Psy/Neuropharmacology) — auth-walled (idp.nature.com 303, ScienceDirect 403); WebSearch surfaced only older items (Feb–Apr 2026 DOIs). No fresh in-window picks added from this tier.
+- Psychiatric Times news — WebSearch returned only items already covered (HPL-003, COMP360 PTSD, brilaroxazine) from prior weeks. No fresh.
+- Tier 4 not activated (Tiers 1-3 yielded 11 fresh items, above the 10 threshold).
+
+Full-text availability: bioRxiv `.full` blocked by Cloudflare per [[reference_biorxiv_fulltext_blocked]] — wrote from structured abstracts. arXiv lead (AMPGAN v3) and arXiv backup (diagnostic-handoff) fetched in full via WebFetch.
+=== 2026-06-17T03:45:28-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-18T03:30:12-07:00 start receptor-and-reason ===
+Episode 36 of Receptor & Reason shipped — 10 items, 13:27 spoken (807s), mp3 6.46MB uploaded to R2, feed updated, ledger appended, committed `025cd95`.
+
+Candidate funnel:
+
+- **bioRxiv** (neuroscience + pharmacology + bioinformatics, 7-day window 2026-06-11 → 2026-06-18, all 1132 entries fetched via cursor pagination, 1103 unique after dedup, 1048 keyword-relevant after CNS/pharm filter, 673 high-relevance after dual-keyword scoring). Substantive shortlist (DOI / title / disposition):
+  - **PICKED (lead)** doi:10.64898/2026.06.14.732113 — Schizophrenia ensemble + clozapine + rational multi-receptor antagonist cocktail without NREM penalty
+  - **PICKED** doi:10.64898/2026.06.14.732204 — Female-biased MDD via committed-OPC GABRG3-NRXN
+  - **PICKED** doi:10.64898/2026.04.22.719367 — Htr1b/triptans on A-fiber mechanonociceptors + orphan Gpr19 as new pain target
+  - **PICKED** doi:10.64898/2026.06.12.731854 — Gi inverts to ↑TNF in glia (vs neurons)
+  - **PICKED** doi:10.64898/2026.03.20.713091 — Gq-pathway activation in CA1 astrocytes rescues post-stroke memory; astrocyte Ca²⁺ leads neurons by 600 ms
+  - **PICKED** doi:10.64898/2026.06.12.731896 — Chronic vapourized cannabis flower + rimonabant withdrawal in male rats + behavioural network analysis
+  - **PICKED** doi:10.64898/2026.06.12.731966 — Cocaine-enriched oral Streptococcus parasanguinis + cysteine-S-sulfate / histamine metabolite chain
+  - **PICKED (closer)** doi:10.64898/2026.06.12.731897 — Cross-condition empirical test of Entropic Brain Theory; psychedelics + schizophrenia colocalize at high-entropy end
+  - doi:10.64898/2026.06.10.731411 — Propofol mechanistic simulation (was a strong tentative pick; **dedup hit — already shipped 2026-06-14**)
+  - doi:10.64898/2026.06.11.731723 — DMS calcium-permeable AMPARs in aversion-resistant alcohol drinking (**dedup hit — already shipped 2026-06-14**)
+  - doi:10.64898/2026.06.10.731267 — LILRB4 DEL→APX1→5xFAD (held; fourth LILRB4 paper in three weeks, would have been editorial overlap with 2026-05-26, 2026-06-10, 2026-06-17 shipped items — different DOI than each, dedup ledger would have allowed, but kept off to avoid serial saturation)
+  - doi:10.64898/2026.06.11.731708 — Subregion-specific NBM/HDB cholinergic input organization in 5xFAD (held)
+  - doi:10.64898/2026.06.11.731777 — Convergent metabolic-kinase axis Parkinson's/MSA (held; bioRxiv full text 403-blocked, abstract-only insufficient for confident summary)
+  - doi:10.64898/2026.06.11.731747 — miR-181 regulates neprilysin + tau pathways AD (held)
+  - doi:10.1101/2025.07.09.663930 — Cholinergic medial septal amyloid REM/cognition v2 (held; v1 outside 7d window though v2 within)
+  - doi:10.64898/2026.06.11.731629 — AI drug repurposing via clinical-trial mining (held; single-author tool paper, case-study-driven)
+  - doi:10.64898/2026.06.13.732037 — Lorentz hyperbolic AD transcriptomics (held; methodology paper, less translational)
+  - doi:10.64898/2026.06.12.731650 — Microglial MyD88 alcohol consumption (held; negative-result outcome)
+  - doi:10.64898/2026.06.09.731031 — Bipolar iPSC cortical-network TLR signaling (held; small n, preliminary)
+  - doi:10.64898/2026.06.10.731399 — Graph QSAR PubChem hepatotoxicity (held; covered as ADMET layer recently)
+
+- **arXiv** (cached `/tmp/ai-nuggets-arxiv-cache.xml`, 1.21 MB, q-bio + cs.AI + cs.CL + cs.MA union, 500 entries, 7-day window). 293 biomed+agentic candidates after keyword filter, 134 after pharma/CNS-focus tightening. Substantive shortlist:
+  - **PICKED** arxiv:2606.19245 — TxBench-PP: AI agents on small-molecule preclinical pharmacology (the most on-target arXiv item of the week)
+  - **PICKED** arxiv:2606.18019 — LLM dementia + depression severity from clinical-interview speech (154 German subjects)
+  - arxiv:2606.17420 — Feynman-Kac Reweighted Schrödinger Bridge Matching for tau PET harmonization (held; PET-imaging method, second-tier vs TxBench-PP)
+  - arxiv:2606.17973 — Fine-tuning LLMs for passive depression severity (held; overlapping niche with 2606.18019)
+  - arxiv:2606.17867 — Quantitative analysis of multimodal biomarkers in AD (held)
+  - arxiv:2606.18979 — Compensating for nonverbal subtests in speech-based dementia (held; overlapping niche)
+  - arxiv:2606.18154 — Cardiac electrophysiology digital twins via agentic discovery (held; cardiac not CNS)
+
+- **Tier 1 journals** (Neuropsychopharmacology / Molecular Psychiatry / Biological Psychiatry / IJNP / PNPBP / Neuropharmacology): not queried in this run; the cron host has had auth-wall 403/303 issues consistently and recent runs have logged the failure mode. Skipped per source-failure-rule; recall hit was modest given the bioRxiv-rich corpus.
+
+- **Tier 3 industry / chemRxiv / Psychiatric Times**: not surfaced in this run; the picks above all clear the 8-item floor with strong CNS-pharm + agentic-AI weight, so further sources weren't needed.
+
+- **Tier 4**: not activated (Tiers 1-2 yielded 10 fresh items, above floor).
+
+Full-text availability: bioRxiv `.full` blocked by Cloudflare per existing memory record — wrote from structured abstracts pulled via API. arXiv leads (TxBench-PP, Reading-between-the-Lines, Feynman-Kac tau PET) opened in full via WebFetch on abs HTML / pdf endpoints.
+
+Dedup catches this run: 2/12 initial picks (731411 propofol, 731723 AMPA alcohol) flagged via shipped.jsonl on `grep -E "{ids}"`, replaced before script finalize.
+
+Header note: lineup is bioRxiv-heavy (8 of 10) by selection rather than source-availability — the neuroscience corpus over the rolling 7d had strong CNS-pharm substance.
+=== 2026-06-18T03:50:41-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-19T03:30:06-07:00 start receptor-and-reason ===
+Episode 37 of Receptor & Reason shipped — 11 items, 15:58 spoken (958s), mp3 7.66MB uploaded to R2, feed updated, ledger appended, committed `2c83a7d`.
+
+Candidate funnel:
+
+- **bioRxiv** (neuroscience + pharm/tox + bioinformatics + genomics + biophysics + genetics + systems biology + molecular biology, 7-day window 2026-06-12 → 2026-06-19, 1031 unique entries pulled via cursor pagination, 515 CNS/pharm/agentic-keyword-relevant after first filter, top 80 inspected). Substantive shortlist (DOI / title / disposition):
+  - **PICKED (lead)** doi:10.64898/2026.04.06.716778 v2 — Psilocybin L5 PyrN 5-HT2A dissociates plasticity from head-twitch
+  - **PICKED** doi:10.1101/2025.01.04.631335 v2 — snRNA-seq psilocybin + ketamine time-course (1/2/4/24/72h)
+  - **PICKED** doi:10.64898/2026.06.11.731523 — Trustworthy agentic genomics, versioned skill libraries
+  - **PICKED** doi:10.64898/2026.06.12.731844 — FlowBench: agentic bioinformatics decomposition
+  - **PICKED** doi:10.64898/2026.06.11.731777 — PD/MSA convergent metabolic-kinase axis (iPSC midbrain spheroids)
+  - **PICKED** doi:10.64898/2026.06.11.731747 — miR-181d regulates neprilysin + tau in AD
+  - **PICKED** doi:10.64898/2026.06.11.731622 — Prenatal alcohol → γ-secretase → AD vulnerability
+  - **PICKED** doi:10.64898/2026.06.14.732178 — Flupyradifurone (FPF) > imidacloprid DA neurotoxicity in C. elegans
+  - **PICKED** doi:10.64898/2026.06.17.732994 — CTACIT cell-type-aware fine-mapping (DRD2 schizophrenia validation)
+  - **PICKED** doi:10.64898/2026.06.16.731709 — Striatal D1/D2 short-term action-outcome memory
+  - doi:10.64898/2026.06.11.731093 — DRN/vlPAG 5-HT vs DA differential aversive responses (held; clean physio but less translational)
+  - doi:10.64898/2026.06.14.732123 — Metabolic Gating + cognitive plasticity (held; speculative)
+  - doi:10.64898/2026.06.15.732494 — α-Syn over-expression + ceruloplasmin iron/redox (held; M17 cell line only)
+  - doi:10.64898/2026.06.13.732018 — PTM proteome-wide in AD brain (held; descriptive observational)
+  - doi:10.64898/2026.06.10.731267 — LILRB4 DEL→APX1 5xFAD (held; 4th LILRB4 paper in 4 weeks, editorial saturation)
+  - doi:10.64898/2026.06.15.732239 — Glycyrrhiza glabra phosphoproteomics PD (held; herbal)
+  - doi:10.64898/2026.06.11.731670 — CYP27A1-VDR HD rescue (held; vitamin D angle)
+  - doi:10.64898/2026.06.13.732037 — Lorentz hyperbolic AD t-SNE (held; methodology)
+  - doi:10.64898/2025.12.03.692036 — Drosophila ethanol sleep-memory inversion (held; fly model)
+  - doi:10.64898/2026.06.10.729142 — VGLUT3 raphe→LS axon terminals (held; anatomy)
+  - doi:10.64898/2026.06.10.731399 — Graph QSAR PubChem hepatotoxicity (held; covered as ADMET layer recently)
+  - doi:10.64898/2026.06.11.731199 — C. elegans α-syn forward genetic UPRmt (held; covered by PD/MSA pick)
+
+- **arXiv** (cached `/tmp/ai-nuggets-arxiv-cache.xml`, 1.21MB, cs.AI + cs.CL + cs.MA + q-bio union, 500 entries, 7-day window). 236 biomed-keyword candidates initially, tightened to 16 strong biomed+agentic. Substantive shortlist:
+  - **PICKED (closer)** arxiv:2606.19899 — Measuring Biological Capabilities and Risks of AI Agents (policy synthesis to close the agentic-AI arc)
+  - arxiv:2606.20120 — Dual-Agent Verified Translation of NL Biology Protocols (held; lab-automation flavor, less pharm)
+  - arxiv:2606.19852 — Zero-Shot Agentic LLMs for Lung Pathology Extraction (held; clinical NLP, off-CNS)
+  - arxiv:2606.19152 — AdsMind multi-agent catalysis (held; off-thesis)
+  - arxiv:2606.18979 — Speech-based dementia subtests (held; overlapping with 2606.18019 shipped yesterday)
+  - arxiv:2606.20164 — MedRLM long-context clinical reasoning (held; broad clinical AI)
+  - arxiv:2606.19183 — LLM-ML hybrid pediatric appendicitis (held; off-CNS)
+  - arxiv:2606.19640 — Multilingual mental-health dialogue datasets (held; infrastructure)
+
+- **Tier 1 journals** (Neuropsychopharmacology / Molecular Psychiatry / Biological Psychiatry / IJNP / PNPBP / Neuropharmacology): not queried — cron host has consistent auth-wall 403/303s, prior runs (2026-06-16, 2026-06-17, 2026-06-18) all logged the same source-side failure. Skipped per source-failure rule; recall hit modest given bioRxiv-rich corpus.
+
+- **Tier 3 chemRxiv / Psychiatric Times**: Psychiatric Times surveyed via WebSearch — no fresh in-window items (May 2026 review already shipped; latest pipeline items are 2025/2024 articles or already covered COMP360 Phase 3 Feb 2026). chemRxiv not surveyed (Cloudflare-gated per PROMPT.md). No fresh picks added.
+
+- **Tier 4**: not activated (Tiers 1-2 yielded 11 fresh items, above 10-item floor).
+
+Full-text availability: bioRxiv `.full` blocked by Cloudflare per existing memory record — wrote from structured abstracts pulled via API. arXiv closer (Measuring Biological Capabilities and Risks of AI Agents) and dual-agent runner-up fetched in full via WebFetch on abs HTML.
+
+Dedup catches this run: 0 — all 11 picks passed the 369-entry shipped-key set on first check.
+
+Header note: lineup is bioRxiv-dominant (10 of 11) by selection — the rolling 7d window had unusually strong psychedelic + neurodegeneration + agentic-genomics substance, with the psilocybin L5 dissociation being the clearest single causal experiment of the week.
+=== 2026-06-19T03:46:36-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-20T03:30:07-07:00 start receptor-and-reason ===
+Episode 38 shipped — 9 items, 2,025 spoken words / 13:25 audio (mistral primary), 6.44 MB uploaded to R2, feed updated, ledger appended, committed `039085f`. Orchestrator will push.
+
+Candidate funnel:
+
+- **bioRxiv** (Tier 1 neuro/pharm + Tier 2 bioinfo + Tier 3 ADMET/AI-drug-design, 7-day window 2026-06-13 → 2026-06-20, 1,059 entries pulled via cursor pagination, 265 CNS/pharm/agentic-relevant after keyword filter + dedup against shipped.jsonl, top 24 inspected). Substantive shortlist:
+  - **PICKED (lead)** doi:10.64898/2026.06.16.732524 — B0AT2/SLC6A15 cryo-EM, S3/S4 intracellular cavities conserved across SLC6
+  - **PICKED** doi:10.1101/2025.05.20.654092 v2 — Forrest lab SERT chloride is architectural cofactor not co-transported
+  - **PICKED** doi:10.64898/2026.06.13.732066 — AmyBind de novo polymorph-specific α-syn fibril binders
+  - **PICKED** doi:10.64898/2026.06.17.732848 — TDP-43 M1 unfolding + MAPKAPK2 inhibitor repurposing for ALS
+  - **PICKED** doi:10.64898/2026.06.11.731670 — Vitamin D – CYP27A1 – VDR rheostat for HD mitochondrial rescue
+  - **PICKED** doi:10.64898/2026.06.13.732095 — Orion computer-using AI agent (CellProfiler/QuPath autonomy)
+  - **PICKED** doi:10.64898/2026.06.15.732318 — DesignMaster diffusion PROTAC linker design
+  - **PICKED** doi:10.64898/2026.06.14.732174 — Wistar Kyoto reciprocal F1 paternal oxycodone vulnerability
+  - **PICKED (closer)** doi:10.64898/2026.06.15.730877 — Quinpirole rat OCD attractor-stability test
+  - doi:10.64898/2026.06.18.732920 — SMARTPocket RNA-pocket geometric DL (held; RNA-target, off-CNS)
+  - doi:10.64898/2026.06.19.733377 — HD developing-striatum scRNAseq (held; abstract-only, paired pick on HD already)
+  - doi:10.1101/2023.03.07.530845 — Tyrosinase-induced neuromelanin LC degeneration v2 (held; 2023 base, narrow update)
+  - doi:10.1101/2025.01.28.635170 — SCN2A cortical neurogenesis v2 (held)
+  - doi:10.64898/2026.06.15.732359 — Astrocyte Kir4.1 seizures (held; ictal-mechanism, fewer drug-discovery hooks)
+  - doi:10.64898/2026.06.15.732239 — Glycyrrhiza glabra phosphoproteomics PD (held; herbal)
+  - doi:10.64898/2026.06.16.732524 — B0AT2 (chosen as lead)
+  - doi:10.64898/2026.06.12.731650 — Microglial MyD88 alcohol (held; negative result)
+  - doi:10.64898/2026.06.11.731775 — OmicOS AI omics agent (held; covered as agentic-genomics on 2026-06-19 sister)
+  - doi:10.64898/2026.06.12.731621 — Lymphatic-venous anastomosis choroid plexus AD (held; surgical/anatomy)
+
+- **arXiv** (cached `/tmp/ai-nuggets-arxiv-cache.xml`, 1.21 MB, 7-day window). 44 biomed+agentic candidates after keyword filter, none picked: 2606.18154 cardiac digital twins (held, off-CNS), 2606.19602 clinical agentic RAG, 2606.20164 MedRLM, 2606.18068 healthcare agent diagnostic-handoff — all weighted lower than the bioRxiv CNS items above. Already-shipped IDs (2606.20120, 2606.19899, etc.) excluded.
+
+- **Nature NPP / Mol Psych / Biological Psychiatry / Neuropharmacology**: same auth-wall 403/303 cron-host failure mode logged in prior 4+ runs. Skipped per source-failure rule. The one Neuropharmacology hit (NSO review, 2026-06-15) noted but not picked — review article, not prioritized over fresh primary work.
+
+- **Psychiatric Times**: one in-window meta-analysis on intranasal esketamine for MDD/TRD (2026-06-15) surfaced but full content blocked (403 from Psychiatric Times direct fetch). Held — couldn't read enough to summarize responsibly per PIPELINE.md.
+
+- **chemRxiv**: Cloudflare-gated, surveyed via `site:chemrxiv.org` web search — no compelling in-window picks.
+
+- **Industry / pharma press** (Xaira, Iambic, Recursion, Insitro, AstraZeneca ChatInvent, Genentech CLADD, Latent Labs): no in-window technical announcements surfaced via WebSearch. Skipped.
+
+- **Tier 4**: not activated (Tiers 1-3 yielded 9 fresh items, above 8-item floor).
+
+Full-text availability: 7 of 9 picks read in full via `scripts/fetch_preprint.py` (jina-full channel succeeded); 2 picks (HD developing-striatum, paternal oxycodone) abstract-only because body HTML hadn't rendered yet — both kept because they were lighter mid/tail items with self-contained abstracts. Note: HD developing-striatum ended up not making the final lineup; only paternal oxycodone (abstract-only) shipped as a tail item, abstract was substantively self-contained for a 1-minute mention.
+
+Dedup catches this run: 0 — all 9 picks cleared the ~380-entry shipped-key set on first check.
+
+Header note: lineup is bioRxiv-only (9 of 9) — the rolling 7d corpus had unusually strong CNS structural-pharmacology weight (B0AT2 + SERT-Cl⁻ in the same week is a once-a-year coincidence), so arXiv/press wasn't needed to fill the floor.
+=== 2026-06-20T03:52:17-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-21T03:40:07-07:00 start receptor-and-reason ===
+Episode shipped. Final summary:
+
+**Receptor & Reason 2026-06-21 — Episode 39** (576s / 9:36, 9 items)
+
+**Pipeline status:** script written → mp3 generated (Mistral Paul Neutral, 5 chunks all primary, no fallback) → R2 published → feed updated (XML validated) → dedup ledger appended → committed (`f834b58`, push deferred to orchestrator).
+
+**Candidate funnel:**
+- bioRxiv (last 7 days, 2026-06-14..2026-06-21): ~985 items scanned across all categories; 352 keyword-survivors after broad CNS/AI filter; tightened to ~30 neuropsychopharm-specific candidates after stripping receptor/GPCR false matches.
+- arXiv (shared daily cache `/tmp/ai-nuggets-arxiv-cache.xml`, 500 entries): 27 agentic-bio survivors after recency + biomed filter; tertiary for this audience — none beat the bioRxiv shortlist.
+- chemRxiv / industry press / journals (NPP, Mol Psychiatry, Biol Psych, Drug Discovery Today): scanned, nothing stronger than the bioRxiv leads in the window.
+- arXiv rate-limit risk: skipped a live API call entirely thanks to the cache.
+
+**Shortlist (substantive, after de-dup against shipped.jsonl):**
+- ★ APOE4 microglial state manifold in AD (Cuevas-Diaz Duran-style spatial+snMultiome) — chosen, lead
+- ★ CP2 mitochondrial complex I modulator restores AD network resilience (Trushina group) — chosen
+- ★ Prenatal THC + NAc MSN mitochondrial bioenergetics — chosen
+- ★ Oxycodone self-admin trajectories across HRDP rat strains (Bachtell lab) — chosen
+- ★ OC ethinyl estradiol + levonorgestrel GR/MR redistribution (Tronson lab) — chosen
+- ★ Hippocampal insulin signaling ↔ mood neurometabolic signature (Lerch lab; abstract-only flagged) — chosen
+- ★ MC2R-MRAP antagonist conformational dynamics (Robinson lab) — chosen
+- ★ Tox21mer transformer foundation model — chosen
+- ★ ContinuumCellAgent autonomous AI-scientist — chosen, light closer
+- Multiple motor proteins regulate ALS TDP-43 axonal transport — runner-up, dropped (TDP-43 well-covered recently)
+- APOE4-adjacent: genetic architecture of dementia risk (Hum Genomics-style) — dropped, less novel
+- Vascular+synaptic proteomes in human TLE — dropped, scope drift from neuropsychopharm core
+- Scopolamine + temporal prediction — dropped, lighter behavioral
+
+**Source failures:** none; all bioRxiv pages fetched cleanly, arXiv cache present and current. Two picks (Lerch hippocampal insulin, MC2R-MRAP) were abstract-only via bioRxiv API fallback because bodies hadn't rendered yet — Lerch flagged explicitly in the spoken script per PIPELINE.md.
+=== 2026-06-21T03:53:31-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-22T03:40:11-07:00 start receptor-and-reason ===
+You've hit your session limit · resets 8am (America/Los_Angeles)
+=== 2026-06-22T03:42:30-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-22T03:42:30-07:00 no episode produced for receptor-and-reason; retrying in 180s ===
+=== 2026-06-22T03:45:30-07:00 start receptor-and-reason (retry 1) ===
+You've hit your session limit · resets 8am (America/Los_Angeles)
+=== 2026-06-22T03:45:33-07:00 done  receptor-and-reason (exit 0) (retry 1) ===
+=== 2026-06-22T03:45:34-07:00 no episode produced for receptor-and-reason; retrying in 180s ===
+=== 2026-06-22T03:48:34-07:00 start receptor-and-reason (retry 2, --model claude-sonnet-4-6) ===
+You've hit your session limit · resets 8am (America/Los_Angeles)
+=== 2026-06-22T03:48:38-07:00 done  receptor-and-reason (exit 0) (retry 2, --model claude-sonnet-4-6) ===
+=== 2026-06-22T03:48:38-07:00 no episode produced for receptor-and-reason; retrying in 180s ===
+=== 2026-06-22T03:51:38-07:00 start receptor-and-reason (retry 3, --model claude-sonnet-4-6) ===
+You've hit your session limit · resets 8am (America/Los_Angeles)
+=== 2026-06-22T03:51:41-07:00 done  receptor-and-reason (exit 0) (retry 3, --model claude-sonnet-4-6) ===
+=== 2026-06-22T03:51:41-07:00 no episode produced for receptor-and-reason; retrying in 180s ===
+=== 2026-06-22T03:54:41-07:00 start receptor-and-reason (retry 4, --model claude-haiku-4-5-20251001) ===
+You've hit your session limit · resets 8am (America/Los_Angeles)
+=== 2026-06-22T03:54:45-07:00 done  receptor-and-reason (exit 0) (retry 4, --model claude-haiku-4-5-20251001) ===
+=== 2026-06-22T03:54:45-07:00 no episode produced for receptor-and-reason; retrying in 180s ===
+=== 2026-06-22T03:57:45-07:00 start receptor-and-reason (retry 5, --model claude-haiku-4-5-20251001) ===
+You've hit your session limit · resets 8am (America/Los_Angeles)
+=== 2026-06-22T03:57:49-07:00 done  receptor-and-reason (exit 0) (retry 5, --model claude-haiku-4-5-20251001) ===
+=== 2026-06-22T03:57:49-07:00 FAILED: no episode produced for receptor-and-reason after all retries ===
+=== 2026-06-22T08:38:04-07:00 start receptor-and-reason (manual rerun) ===
+Episode 40 shipped: 10 items, 15:35 spoken, mp3 published to R2, feed updated, dedup ledger appended, and committed.
+
+## Candidate funnel (2026-06-22)
+
+**bioRxiv** — 1,108 items scanned across 2026-06-15 to 2026-06-22 (full daily pagination, no sampling). After dedup-by-DOI and category filter (neuroscience, pharmacology/toxicology, bioinformatics, systems biology), 237 candidates surfaced; 31 scored positive against the show's CNS-drug-discovery + agentic-AI rubric.
+
+**arXiv** — pre-fetched shared daily cache (500 entries) filtered to 7-day window + biology-adjacent agentic/LLM/generative keywords.
+
+**Press/journals** — Psychiatric Times, ACNP/SOBP/ECNP, Nature/Neuropharm Family — no high-confidence fresh items beyond what bioRxiv already had today.
+
+Substantive shortlist (chosen marked ★):
+- ★ ADLumin-5 chemiluminescence photodegradation of misfolded proteins — 10.64898/2026.06.16.732486 (abstract-only, posted today)
+- ★ Amyloid PET tracer × SULT off-target docking/MD — 10.64898/2026.06.16.732640
+- ★ Chimeric aducanumab sex × IgG mechanism in 5xFAD (MODEL-AD/Dage) — 10.64898/2026.06.16.731973
+- ★ Rubicon Fv-HSP72 RBB012-CTB rescues NOR after blast TBI — 10.64898/2026.06.11.726712
+- ★ INPP5D/SHIP1 lysosomal microglia in AD risk — 10.1101/2025.10.27.684632 v2
+- ★ Microglial MyD88 × voluntary ethanol consumption (negative-with-twist) — 10.64898/2026.06.12.731650
+- ★ TxBench-PP AI agent benchmark for preclinical pharmacology — arxiv:2606.19245v2
+- ★ SteerAF distogram-steered AF2 alternative conformations — 10.64898/2026.06.19.733296
+- ★ SMARTPocket geometric DL for RNA ligandable pockets — 10.64898/2026.06.18.732920 (abstract-only)
+- ★ Cortisol-GR pregnancy hepatic transporter induction — 10.64898/2026.06.15.732466 (abstract-only)
+- Tyrosinase-induced neuromelanin/LC degeneration — passed over (v4 update of established work)
+- ADLumin/PET tracer candidates around oxytocin in Fmr1-KO, Galectin-3 in prion, photodegradation alternates — passed over (insufficient drug-discovery angle vs picks)
+- OmicOS, scIsoAgent, OmniPath Metabo — passed over (TxBench-PP is the stronger agentic-AI pick today)
+- VFB-MCP — excluded; shipped today by biomedical-agentic-ai
+=== 2026-06-22T08:59:18-07:00 done  receptor-and-reason (exit 0) ===
+=== 2026-06-23T02:40:06-07:00 start receptor-and-reason ===
+Episode shipped. Commit d3a92f9. Audio is 15:58, 10 items. Orchestrator handles the push.
+
+## Candidate funnel
+
+**bioRxiv (Tier 1 + Tier 2)** — 844 unique preprints across 2026-06-17 → 2026-06-23 (paginated daily); after neuroscience/pharm filter + neuropsychpharm keyword filter + dedup ledger: 119 Tier 1 + 22 Tier 2 candidates.
+
+**arXiv** — 500 entries in `/tmp/ai-nuggets-arxiv-cache.xml` (last 7 days, cs.AI/cs.CL/cs.MA/q-bio union); after agent + biomed filter: 229 candidates, narrowed by hand to ~5 strong neuro/biomed picks.
+
+**Tier 1 journals** — Neuropsychopharmacology (last 7 days, via WebSearch fallback since `nature.com` is gated): 5 fresh items surfaced (LSD RCT, orexin cross-over, NSSI white matter, cannabis-dopamine iron, early-life noradrenergic). Molecular Psychiatry browsed at a higher level. Other Tier 1 journals (Mol Psych, Biol Psych, IJNP, Prog Neuropsych, Neuropharmacology) not deep-scanned this run due to nature.com auth wall — small recall gap, logged here.
+
+**Psychiatric Times** — 3 items in the 7-day window (cytisinicline CRL, DT120 Emerge, Elunetirom — older than 7 days, dropped).
+
+**Tier 3** — CPT P&SP / CP&T / DDT / chemRxiv not separately polled (bandwidth); industry press surfaced via the DT120/Achieve searches.
+
+**Substantive shortlist** (after dropping spurious matches; ★ = chosen):
+- ★ Definium DT120 Phase 3 Emerge in MDD — Psychiatric Times / Business Wire 2026-06-22
+- ★ LSD acute/post-acute RCT — Neuropsychopharmacology 2026-06-18 (doi 10.1038/s41386-026-02454-7)
+- ★ Orexin receptor cross-over for resilience — Neuropsychopharmacology 2026-06-21 (doi 10.1038/s41386-026-02468-1)
+- ★ FDA CRL for cytisinicline — Psychiatric Times 2026-06-22
+- ★ SV endocytosis in nociceptors LNP-CRISPR — bioRxiv 10.64898/2026.06.17.732993
+- ★ 4-PBA + GAT-1 gene aug for SLC6A1 DEE — bioRxiv 10.64898/2026.06.05.730491
+- ★ Schizophrenia risk gene-enriched prefrontal ensemble cocktail — bioRxiv 10.64898/2026.06.14.732113
+- ★ VFB-MCP Drosophila connectomics — bioRxiv 10.64898/2026.06.16.732577
+- ★ Foundation models for epileptogenic zone — arXiv 2606.22657
+- ★ Persona-conditioned LLM for PWUD — arXiv 2606.23387
+- Pharmaceutical TAS2R14 agonists — bioRxiv 10.64898/2026.06.17.732860 (passed: peripheral pharm, off-topic for neuropsych)
+- GPR65 in synoviocytes — bioRxiv 10.64898/2026.06.16.732753 (passed: peripheral pain, less novel than SV-endocytosis pick)
+- Htr1b/triptans Gi/o GPCR analysis — bioRxiv 10.64898/2026.04.22.719367 v2 (passed: v2 update with limited new content)
+- Programmable UGA stop-codon repair in mammalian brain — bioRxiv 10.64898/2026.05.13.724978 v3 (passed: v3 already in literature; saving for a slow day)
+- BioMatrix / HoloCell / OmniCell foundation-model preprints — bioRxiv (passed: thin novelty, three at once would crowd the AI segment)
+- OpenBioRQ unsolved-questions agent benchmark — arXiv 2606.21959 (passed: borderline; PWUD-LLM is more neuropsych-aligned)
+- EHR-Complex medical agents — arXiv 2606.23301 (passed: VISTA-Architect and similar clinical-agent items shipped recently on adjacent shows; signal getting saturated)
+
+Sources:
+- [Definium Therapeutics Phase 3 Emerge topline](https://www.businesswire.com/news/home/20260622572802/en/)
+- [FDA CRL for cytisinicline](https://www.psychiatrictimes.com/view/fda-issues-crl-for-cytisinicline-for-smoking-cessation-in-adults)
+- [LSD post-acute RCT (Neuropsychopharmacology)](https://www.nature.com/articles/s41386-026-02454-7)
+- [Orexin cross-over (Neuropsychopharmacology)](https://www.nature.com/articles/s41386-026-02468-1)
+=== 2026-06-23T02:57:13-07:00 done  receptor-and-reason (exit 0) ===
